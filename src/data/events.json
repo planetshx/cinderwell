@@ -1,0 +1,363 @@
+{
+  "events": [
+    {
+      "id": "EV01",
+      "title": "倒扣的钟",
+      "text": "井道中央挂着一口倒扣的铜钟。钟下压着一只还能转动的钱匣，旁边写着：“取一枚，留一枚，钟就不会响。”钱匣里只有两枚薪币。",
+      "options": [
+        {
+          "label": "只取一枚",
+          "hint": "获得 12 行银，稳妥无事",
+          "effects": { "silver": 12 }
+        },
+        {
+          "label": "全部拿走",
+          "hint": "获得 28 行银，但钟声会惊动暗处的湿虫",
+          "effects": { "silver": 28, "triggerBattle": ["E01", "E01"] }
+        },
+        {
+          "label": "让弩手射断钟绳",
+          "hint": "需要【弩手】：砸开暗墙，免战得 22 行银与 1 份止血膏",
+          "requireClass": "crossbow",
+          "effects": { "silver": 22, "consumable": "C01" }
+        }
+      ]
+    },
+    {
+      "id": "EV02",
+      "title": "未熄的炭盆",
+      "text": "潮湿的拐角里居然摆着半盆还在冒青烟的炭火，旁边散落着生锈的铁钳和一截焦木。不知是前一支队伍留下的，还是别的什么人。",
+      "options": [
+        {
+          "label": "烤火休整片刻",
+          "hint": "全队回复 15% 生命，灯火 +10%",
+          "effects": { "healPct": 0.15, "torch": 10 }
+        },
+        {
+          "label": "翻找炭灰深处",
+          "hint": "灯火 -6%，获得 6 铁料与 15 余温",
+          "effects": { "torch": -6, "iron": 6, "ember": 15 }
+        },
+        {
+          "label": "让引火师收拢余烬",
+          "hint": "需要【引火师】：免费获得 25 余温与 1 瓶火油",
+          "requireClass": "pyro",
+          "effects": { "ember": 25, "consumable": "C04" }
+        }
+      ]
+    },
+    {
+      "id": "EV03",
+      "title": "卡住的矿车",
+      "text": "一辆装满废铁与枕木的矿车歪在铁轨尽头，轮轴锈死在碎砖缝里。硬推可能会把松动的顶梁震塌。",
+      "options": [
+        {
+          "label": "小心绕过离开",
+          "hint": "稳步前行，灯火 +5%",
+          "effects": { "torch": 5 }
+        },
+        {
+          "label": "硬推卸货",
+          "hint": "前排承受 18 点落石伤害，带走 8 铁料与 6 木料",
+          "effects": { "frontDamage": 18, "iron": 8, "wood": 6 }
+        },
+        {
+          "label": "让持盾者架盾顶住顶梁",
+          "hint": "需要【持盾者】：无伤搬走 8 铁料与 6 木料",
+          "requireClass": "shield",
+          "effects": { "iron": 8, "wood": 6 }
+        }
+      ]
+    },
+    {
+      "id": "EV04",
+      "title": "迷路的采菌人",
+      "text": "一个裹着湿麻袋的男人蹲在石缝边，他的灯已经彻底熄了，怀里紧抱着半筐发微光的菌子。“给口干粮，或者借点光，我把捡到的火印拓片给你。”",
+      "options": [
+        {
+          "label": "礼貌指路离开",
+          "hint": "对方谢赠 10 行银与 10 余温",
+          "effects": { "silver": 10, "ember": 10 }
+        },
+        {
+          "label": "付 12 行银买下他的情报",
+          "hint": "消耗 12 行银，获得 25 余温与 10% 灯火",
+          "requireSilver": 12,
+          "effects": { "silver": -12, "ember": 25, "torch": 10 }
+        },
+        {
+          "label": "让提灯人分他半盏火",
+          "hint": "需要【提灯人】：消耗 8% 灯火，直接获得 1 次火印三选一",
+          "requireClass": "lantern",
+          "effects": { "torch": -8, "grantSeal": true }
+        }
+      ]
+    },
+    {
+      "id": "EV05",
+      "title": "浸水的账房箱",
+      "text": "黑水退去后露出半截铁皮箱，锁扣已经烂透。里面浸泡着几捆发软的纸票和一只沉甸甸的夹层。",
+      "options": [
+        {
+          "label": "只拿外层散币",
+          "hint": "获得 14 行银，安全离开",
+          "effects": { "silver": 14 }
+        },
+        {
+          "label": "撬开暗格夹层",
+          "hint": "获得 34 行银与 12 余温，但会惊动 2 只锈钉鼠",
+          "effects": { "silver": 34, "ember": 12, "triggerBattle": ["E02", "E02"] }
+        }
+      ]
+    },
+    {
+      "id": "EV06",
+      "title": "裂开的油罐",
+      "text": "旧工坊的铁架上倒着一只还在滴油的铜罐，刺鼻的煤油味顺着风飘满整条井道。",
+      "options": [
+        {
+          "label": "当场给提灯添油",
+          "hint": "灯火立即 +18%",
+          "effects": { "torch": 18 }
+        },
+        {
+          "label": "装瓶收进背包",
+          "hint": "灯火 -5%，获得 粗油灯芯×1 与 火油瓶×1",
+          "effects": { "torch": -5, "consumable": "C02", "consumable2": "C04" }
+        }
+      ]
+    },
+    {
+      "id": "EV07",
+      "title": "墙后的敲击声",
+      "text": "砖墙另一侧传来缓慢而有节奏的“咚、咚”声。隔着砖缝看不清里面是受困的旧井工，还是已经空掉的骸骨。",
+      "options": [
+        {
+          "label": "不做停留继续前进",
+          "hint": "保持冷静，获得 10 余温",
+          "effects": { "ember": 10 }
+        },
+        {
+          "label": "凿开砖缝探查",
+          "hint": "灯火 -10%，可能挖出 1 枚炉晶，也可能遭遇掘井工骸",
+          "effects": { "torch": -10, "crystal": 1, "chanceBattle": { "chance": 0.5, "enemies": ["E05"] } }
+        },
+        {
+          "label": "高举旧井提灯照看砖缝",
+          "hint": "队伍装备【旧井提灯】：避开怪物，稳拿 1 枚炉晶与 15 行银",
+          "requireEquip": "T02",
+          "effects": { "crystal": 1, "silver": 15 }
+        }
+      ]
+    },
+    {
+      "id": "EV08",
+      "title": "破损的旧火脉",
+      "text": "一段裸露在地底岩层里的赤红石脉仍在微微跳动，缝隙里渗出滚烫的热气，像一截还未凉透的血管。",
+      "options": [
+        {
+          "label": "撬下边缘炉晶",
+          "hint": "灯火 -10%，获得 1 枚炉晶与 15 余温",
+          "effects": { "torch": -10, "crystal": 1, "ember": 15 }
+        },
+        {
+          "label": "借火脉温养灯芯",
+          "hint": "全队恢复 25% 生命，灯火 +20%",
+          "effects": { "healPct": 0.25, "torch": 20 }
+        }
+      ]
+    },
+    {
+      "id": "EV09",
+      "chapter": 2,
+      "title": "涨潮钱庄暗格",
+      "text": "黑水退去的青石柜台后露出一排沉铜铭牌，账房先生临走前似乎把沉市商票锁在了暗格里。",
+      "options": [
+        {
+          "label": "撬取沉铜铭牌",
+          "hint": "稳稳收获 沉铜 +8 与 12 余温",
+          "effects": { "chapterMetal": 8, "ember": 12 }
+        },
+        {
+          "label": "涉水翻找金库暗格",
+          "hint": "灯火 -8%，得 行银 +40 与 沉铜 +6，但有 50% 惊动黑水伏兵",
+          "effects": { "torch": -8, "silver": 40, "chapterMetal": 6, "chanceBattle": { "chance": 0.5, "enemies": ["E06", "E07"] } }
+        }
+      ]
+    },
+    {
+      "id": "EV10",
+      "chapter": 2,
+      "title": "湿透的渡船票",
+      "text": "码头拴船柱上系着半盏还能燃的铜提灯，船头摆着一只沉市渡客留下的防水行囊。",
+      "options": [
+        {
+          "label": "取下铜灯添油",
+          "hint": "灯火 +22%，全队回血 15%",
+          "effects": { "torch": 22, "healPct": 0.15 }
+        },
+        {
+          "label": "拆解行囊与船锚",
+          "hint": "获得 沉铜 +9、止血膏 ×1",
+          "effects": { "chapterMetal": 9, "consumable": "C01" }
+        }
+      ]
+    },
+    {
+      "id": "EV11",
+      "chapter": 3,
+      "title": "冷却中的锻魂模",
+      "text": "铸渊高炉旁留着一只半凝固的秘钢剑胚，炉灰里余温滚烫，正好可以用来打磨兵刃。",
+      "options": [
+        {
+          "label": "趁热取走秘钢胚",
+          "hint": "获得 秘钢 +8、余温 +18",
+          "effects": { "chapterMetal": 8, "ember": 18 }
+        },
+        {
+          "label": "用铁钳淬炼小队武器",
+          "hint": "本局全队攻击 +4，但前排受灼伤 -12 血",
+          "effects": { "tempAtk": 4, "frontDamage": 12 }
+        },
+        {
+          "label": "让持盾者用盾面隔热取出",
+          "hint": "需要【持盾者】：无伤得 秘钢 +10 与 本局攻击 +3",
+          "requireClass": "shield",
+          "effects": { "chapterMetal": 10, "tempAtk": 3 }
+        }
+      ]
+    },
+    {
+      "id": "EV12",
+      "chapter": 3,
+      "title": "停机的铁偶残躯",
+      "text": "一具高大的铸渊守卫铁偶靠墙停机，胸口炉芯还闪烁着最后一点橙红余火。",
+      "options": [
+        {
+          "label": "拆下秘钢装甲片",
+          "hint": "获得 秘钢 +9 与 20 行银",
+          "effects": { "chapterMetal": 9, "silver": 20 }
+        },
+        {
+          "label": "唤醒残存火印拓片",
+          "hint": "消耗 8% 灯火，获得 1 次火印三选一",
+          "effects": { "torch": -8, "grantSeal": true }
+        }
+      ]
+    },
+    {
+      "id": "EV13",
+      "chapter": 4,
+      "title": "发光菌母的低语",
+      "text": "幽蓝的菌丝垂在穹顶，渗出温热清甜的莹魄露珠，闻久了竟让人听见地面上昔日钟声的回响。",
+      "options": [
+        {
+          "label": "收集凝结的莹魄",
+          "hint": "获得 莹魄 +9、余温 +15",
+          "effects": { "chapterMetal": 9, "ember": 15 }
+        },
+        {
+          "label": "静坐倾听并借露疗伤",
+          "hint": "全队回复 30% 生命，灯火 +15%",
+          "effects": { "healPct": 0.3, "torch": 15 }
+        },
+        {
+          "label": "让引火师灼烧外围毒孢",
+          "hint": "需要【引火师】：稳拿 莹魄 +11 与 1 份莹魄清心剂",
+          "requireClass": "pyro",
+          "effects": { "chapterMetal": 11, "consumable": "C06" }
+        }
+      ]
+    },
+    {
+      "id": "EV14",
+      "chapter": 4,
+      "title": "采菌人遗留的药匣",
+      "text": "石台缝隙里藏着一只密封完好的铜匣，里面整整齐齐码着抗孢药剂和晶亮的菌珀。",
+      "options": [
+        {
+          "label": "带走药剂与菌珀",
+          "hint": "获得 莹魄 +7 与 莹魄清心剂 ×1",
+          "effects": { "chapterMetal": 7, "consumable": "C06" }
+        },
+        {
+          "label": "就地配制灯油膏",
+          "hint": "灯火 +25%，获得 25 余温",
+          "effects": { "torch": 25, "ember": 25 }
+        }
+      ]
+    },
+    {
+      "id": "EV15",
+      "chapter": 5,
+      "title": "停摆的青铜日晷",
+      "text": "一座微型青铜日晷立在无昼庭廊柱下，晷针上嵌着一圈闪烁紫光的黑曜碎片。",
+      "options": [
+        {
+          "label": "撬下黑曜碎片",
+          "hint": "获得 曜石 +9 与 24 行银",
+          "effects": { "chapterMetal": 9, "silver": 24 }
+        },
+        {
+          "label": "校准晷针激活残光",
+          "hint": "灯火 +20%，并获得 1 次火印三选一",
+          "effects": { "torch": 20, "grantSeal": true }
+        }
+      ]
+    },
+    {
+      "id": "EV16",
+      "chapter": 5,
+      "title": "无名骑士的断刃",
+      "text": "白袍早已被岁月风化，唯有插入黑曜石砖的断剑依旧寒光凛冽，剑柄上缠着一枚护灵符。",
+      "options": [
+        {
+          "label": "收走护灵符与曜石",
+          "hint": "获得 曜石 +8 与 曜石护灵符 ×1",
+          "effects": { "chapterMetal": 8, "consumable": "C07" }
+        },
+        {
+          "label": "敬礼致意并借刃磨锋",
+          "hint": "本局全队攻击 +5，全队回血 20%",
+          "effects": { "tempAtk": 5, "healPct": 0.2 }
+        }
+      ]
+    },
+    {
+      "id": "EV17",
+      "chapter": 6,
+      "title": "初代掌炉人的笔记",
+      "text": "残页在热风中翻动，字迹工整地写着地日双脉的平衡之法，页脚粘着几粒晶莹的星屑。",
+      "options": [
+        {
+          "label": "仔细收起星屑与余温",
+          "hint": "获得 星屑 +10、炉晶 +1、余温 +25",
+          "effects": { "chapterMetal": 10, "crystal": 1, "ember": 25 }
+        },
+        {
+          "label": "依笔记重调提灯火芯",
+          "hint": "灯火 +30%，本局全队攻击 +5",
+          "effects": { "torch": 30, "tempAtk": 5 }
+        }
+      ]
+    },
+    {
+      "id": "EV18",
+      "chapter": 6,
+      "title": "双脉共鸣晶簇",
+      "text": "地心红光与地面微光在此交汇，凝成一簇如星辰般跳动的晶体，散发着令人安心的暖意。",
+      "options": [
+        {
+          "label": "采掘星屑晶簇",
+          "hint": "获得 星屑 +11 与 40 行银",
+          "effects": { "chapterMetal": 11, "silver": 40 }
+        },
+        {
+          "label": "沐浴共鸣之光",
+          "hint": "全队回复 40% 生命，灯火 +25%，获 1 次火印三选一",
+          "effects": { "healPct": 0.4, "torch": 25, "grantSeal": true }
+        }
+      ]
+    }
+  ]
+}

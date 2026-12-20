@@ -1,0 +1,176 @@
+{
+  "initialResources": {
+    "ration": 0,
+    "wood": 0,
+    "iron": 0,
+    "crystal": 0,
+    "silver": 0,
+    "copper": 0,
+    "steel": 0,
+    "amber": 0,
+    "obsidian": 0,
+    "starshard": 0
+  },
+  "baseCaps": {
+    "ration": 600,
+    "wood": 600,
+    "iron": 400,
+    "crystal": 60,
+    "copper": 300,
+    "steel": 300,
+    "amber": 300,
+    "obsidian": 300,
+    "starshard": 300
+  },
+  "capBonusPerFurnaceLv": {
+    "ration": 900,
+    "wood": 900,
+    "iron": 600,
+    "crystal": 50,
+    "copper": 400,
+    "steel": 400,
+    "amber": 400,
+    "obsidian": 400,
+    "starshard": 400
+  },
+  "rationConsumePerNpcPerMin": 1.0,
+  "buildings": {
+    "furnace": {
+      "id": "furnace",
+      "name": "长明炉",
+      "kind": "core",
+      "maxLevel": 6,
+      "desc": "扩大仓库上限、离线时长与建筑最高等级，高阶解锁恒火产线",
+      "levels": [
+        { "level": 1, "reqChapter": 1, "cost": null, "popCap": 6, "offlineHours": 8, "otherMaxLv": 2, "note": "离线 8h · 基础仓储 · 其他建筑上限 Lv.2" },
+        { "level": 2, "reqChapter": 1, "cost": { "wood": 260, "iron": 120, "crystal": 1, "silver": 80 }, "popCap": 8, "offlineHours": 10, "otherMaxLv": 3, "note": "离线 10h · 焦炭炽火 · 建筑上限 Lv.3" },
+        { "level": 3, "reqChapter": 2, "cost": { "wood": 560, "iron": 280, "copper": 35, "crystal": 2, "silver": 190 }, "popCap": 10, "offlineHours": 12, "otherMaxLv": 4, "note": "离线 12h · 沉铜熔火 · 建筑上限 Lv.4" },
+        { "level": 4, "reqChapter": 3, "cost": { "wood": 920, "iron": 460, "copper": 40, "steel": 35, "crystal": 4, "silver": 340 }, "popCap": 12, "offlineHours": 14, "otherMaxLv": 5, "note": "离线 14h · 锻渊烈火 · 建筑上限 Lv.5" },
+        { "level": 5, "reqChapter": 4, "cost": { "wood": 1350, "iron": 680, "steel": 45, "amber": 40, "crystal": 6, "silver": 520 }, "popCap": 14, "offlineHours": 18, "otherMaxLv": 6, "note": "离线 18h · 莹魄幽火 · 建筑上限 Lv.6" },
+        { "level": 6, "reqChapter": 6, "cost": { "wood": 1900, "iron": 980, "obsidian": 45, "starshard": 35, "crystal": 10, "silver": 780 }, "popCap": 16, "offlineHours": 24, "otherMaxLv": 6, "note": "离线 24h · 地日恒火 · 自动凝萃星屑" }
+      ]
+    },
+    "workshop": {
+      "id": "workshop",
+      "name": "锻造工坊",
+      "kind": "utility",
+      "requiresFurnace": 1,
+      "maxLevel": 6,
+      "desc": "随等级逐步解锁高阶装备图纸打造与装备强化上限",
+      "levels": [
+        { "level": 0, "reqChapter": 1, "cost": null, "slots": 0, "note": "建成熔铁炉后自动开启 Lv.1" },
+        { "level": 1, "reqChapter": 1, "cost": { "wood": 70, "iron": 35 }, "slots": 1, "note": "解锁【黑铁/初阶青铜】打造 · 强化上限 +2" },
+        { "level": 2, "reqChapter": 2, "cost": { "wood": 220, "iron": 120, "copper": 24, "silver": 90 }, "slots": 1, "note": "解锁【白银精良】打造 · 强化上限 +3" },
+        { "level": 3, "reqChapter": 3, "cost": { "wood": 420, "iron": 240, "copper": 25, "steel": 24, "crystal": 2, "silver": 180 }, "slots": 2, "note": "解锁【赤金稀有】打造 · 强化上限 +4" },
+        { "level": 4, "reqChapter": 4, "cost": { "wood": 680, "iron": 380, "steel": 28, "amber": 26, "crystal": 3, "silver": 300 }, "slots": 2, "note": "解锁【菌珀特化】打造 · 强化上限 +5" },
+        { "level": 5, "reqChapter": 5, "cost": { "wood": 980, "iron": 540, "amber": 30, "obsidian": 26, "crystal": 5, "silver": 460 }, "slots": 2, "note": "解锁【黑曜传说】打造 · 强化上限 +6" },
+        { "level": 6, "reqChapter": 6, "cost": { "wood": 1400, "iron": 760, "obsidian": 30, "starshard": 26, "crystal": 8, "silver": 680 }, "slots": 3, "note": "解锁【星火终极】打造 · 强化上限 +7" }
+      ]
+    },
+    "wellhead": {
+      "id": "wellhead",
+      "name": "旧井台",
+      "kind": "core",
+      "maxLevel": 4,
+      "desc": "修复井口绞盘，提升冒险家名额与探险视野",
+      "levels": [
+        { "level": 0, "reqChapter": 1, "cost": null, "bagCap": 0, "note": "尚未修复" },
+        { "level": 1, "reqChapter": 1, "cost": { "wood": 80, "iron": 40, "ration": 30 }, "bagCap": 8, "note": "解锁冒险家酒馆与深井远征（名额 6）" },
+        { "level": 2, "reqChapter": 2, "cost": { "wood": 220, "iron": 110, "copper": 20, "silver": 75 }, "bagCap": 10, "note": "冒险家上限增至 8 · 补给位+1" },
+        { "level": 3, "reqChapter": 3, "cost": { "wood": 480, "iron": 240, "steel": 24, "crystal": 2, "silver": 180 }, "bagCap": 12, "note": "冒险家上限增至 12 · 60%灯火透视精英" },
+        { "level": 4, "reqChapter": 5, "cost": { "wood": 900, "iron": 460, "obsidian": 24, "crystal": 4, "silver": 360 }, "bagCap": 16, "note": "冒险家上限增至 16 · 深渊行囊扩容" }
+      ]
+    },
+    "kitchen": {
+      "id": "kitchen",
+      "name": "灶房",
+      "kind": "production",
+      "resource": "ration",
+      "maxLevel": 5,
+      "desc": "派驻居民自动产出口粮，Lv.4 起可同时凝萃菌海莹魄",
+      "levels": [
+        { "level": 0, "reqChapter": 1, "cost": null, "ratePerMin": 0, "slots": 0 },
+        { "level": 1, "reqChapter": 1, "cost": { "wood": 35 }, "ratePerMin": 8, "slots": 1 },
+        { "level": 2, "reqChapter": 1, "cost": { "wood": 140, "iron": 60, "silver": 45 }, "ratePerMin": 14, "slots": 2 },
+        { "level": 3, "reqChapter": 2, "cost": { "wood": 360, "iron": 160, "copper": 20, "silver": 120 }, "ratePerMin": 22, "slots": 2 },
+        { "level": 4, "reqChapter": 4, "cost": { "wood": 740, "iron": 340, "amber": 22, "crystal": 2, "silver": 240 }, "ratePerMin": 34, "slots": 3, "note": "附产菌海莹魄" },
+        { "level": 5, "reqChapter": 5, "cost": { "wood": 1200, "iron": 560, "amber": 30, "obsidian": 18, "crystal": 4, "silver": 420 }, "ratePerMin": 48, "slots": 3, "note": "高产菌汤 · 莹魄产速提升" }
+      ]
+    },
+    "lumber": {
+      "id": "lumber",
+      "name": "木料架",
+      "kind": "production",
+      "resource": "wood",
+      "maxLevel": 5,
+      "desc": "派驻居民自动收集木料与高阶燃料",
+      "levels": [
+        { "level": 0, "reqChapter": 1, "cost": null, "ratePerMin": 0, "slots": 0 },
+        { "level": 1, "reqChapter": 1, "cost": { "wood": 40 }, "ratePerMin": 7, "slots": 1 },
+        { "level": 2, "reqChapter": 1, "cost": { "wood": 150, "iron": 60, "silver": 45 }, "ratePerMin": 13, "slots": 2 },
+        { "level": 3, "reqChapter": 2, "cost": { "wood": 380, "iron": 160, "copper": 20, "silver": 120 }, "ratePerMin": 21, "slots": 2 },
+        { "level": 4, "reqChapter": 3, "cost": { "wood": 780, "iron": 360, "steel": 22, "crystal": 2, "silver": 250 }, "ratePerMin": 32, "slots": 3 },
+        { "level": 5, "reqChapter": 5, "cost": { "wood": 1250, "iron": 580, "obsidian": 22, "crystal": 4, "silver": 420 }, "ratePerMin": 46, "slots": 3 }
+      ]
+    },
+    "smelter": {
+      "id": "smelter",
+      "name": "熔铁炉",
+      "kind": "production",
+      "resource": "iron",
+      "maxLevel": 5,
+      "desc": "自动熔铁，高阶同步冶炼沉铜与秘钢",
+      "levels": [
+        { "level": 0, "reqChapter": 1, "cost": null, "ratePerMin": 0, "slots": 0 },
+        { "level": 1, "reqChapter": 1, "cost": { "wood": 60, "iron": 25 }, "ratePerMin": 5, "slots": 1 },
+        { "level": 2, "reqChapter": 2, "cost": { "wood": 180, "iron": 90, "copper": 18, "silver": 65 }, "ratePerMin": 10, "slots": 2, "note": "解冻沉市矿脉 · 自动附产沉铜" },
+        { "level": 3, "reqChapter": 3, "cost": { "wood": 420, "iron": 200, "copper": 25, "steel": 20, "silver": 150 }, "ratePerMin": 17, "slots": 2, "note": "铸渊鼓风 · 自动附产沉铜与秘钢" },
+        { "level": 4, "reqChapter": 4, "cost": { "wood": 840, "iron": 400, "steel": 28, "amber": 20, "crystal": 2, "silver": 280 }, "ratePerMin": 26, "slots": 3 },
+        { "level": 5, "reqChapter": 5, "cost": { "wood": 1350, "iron": 640, "obsidian": 24, "crystal": 4, "silver": 460 }, "ratePerMin": 38, "slots": 3 }
+      ]
+    },
+    "market": {
+      "id": "market",
+      "name": "井口集市",
+      "kind": "utility",
+      "maxLevel": 6,
+      "desc": "随章节扩建商路，逐步解锁更高品阶装备与补给供货",
+      "levels": [
+        { "level": 1, "reqChapter": 1, "cost": null, "slots": 1, "note": "第1章商货（青铜装/基础补给）· 5件回购" },
+        { "level": 2, "reqChapter": 2, "cost": { "wood": 200, "iron": 100, "copper": 22, "silver": 90 }, "slots": 1, "note": "第2章商货（白银装/火油瓶）· 8件回购" },
+        { "level": 3, "reqChapter": 3, "cost": { "wood": 420, "iron": 220, "steel": 24, "crystal": 1, "silver": 190 }, "slots": 2, "note": "第3章商货（赤金装/烟雾弹）· 10件回购" },
+        { "level": 4, "reqChapter": 4, "cost": { "wood": 680, "iron": 360, "amber": 24, "crystal": 2, "silver": 310 }, "slots": 2, "note": "第4章商货（菌珀装/清心剂）· 12件回购" },
+        { "level": 5, "reqChapter": 5, "cost": { "wood": 980, "iron": 520, "obsidian": 24, "crystal": 4, "silver": 480 }, "slots": 2, "note": "第5章商货（黑曜装/护灵符）· 15件回购" },
+        { "level": 6, "reqChapter": 6, "cost": { "wood": 1400, "iron": 740, "starshard": 24, "crystal": 6, "silver": 720 }, "slots": 3, "note": "第6章商货（星火终极神装）· 20件回购" }
+      ]
+    },
+    "infirmary": {
+      "id": "infirmary",
+      "name": "看护所",
+      "kind": "utility",
+      "requiresFurnace": 1,
+      "maxLevel": 3,
+      "desc": "加快负伤冒险家休养恢复（小满专精）",
+      "levels": [
+        { "level": 0, "reqChapter": 1, "cost": null, "slots": 0, "note": "修复旧井台后可建" },
+        { "level": 1, "reqChapter": 1, "cost": { "wood": 100, "iron": 45, "silver": 35 }, "slots": 1, "healSpeedBonus": 0.4, "note": "冒险家休养提速 +40%" },
+        { "level": 2, "reqChapter": 2, "cost": { "wood": 300, "iron": 150, "copper": 22, "crystal": 1, "silver": 110 }, "slots": 2, "healSpeedBonus": 0.8, "note": "冒险家休养提速 +80%" },
+        { "level": 3, "reqChapter": 4, "cost": { "wood": 660, "iron": 320, "amber": 26, "crystal": 2, "silver": 260 }, "slots": 2, "healSpeedBonus": 1.4, "note": "菌珀疗愈 · 休养提速 +140%" }
+      ]
+    },
+    "archive": {
+      "id": "archive",
+      "name": "档案室",
+      "kind": "utility",
+      "requiresFurnace": 1,
+      "maxLevel": 3,
+      "desc": "整理井下记录提升远征经验，Lv.3 可凿取无昼曜石",
+      "levels": [
+        { "level": 0, "reqChapter": 1, "cost": null, "slots": 0, "note": "修复旧井台后可建" },
+        { "level": 1, "reqChapter": 1, "cost": { "wood": 110, "iron": 50, "silver": 45 }, "slots": 1, "expBonus": 0.15, "note": "冒险家远征经验 +15%" },
+        { "level": 2, "reqChapter": 3, "cost": { "wood": 360, "iron": 170, "steel": 22, "crystal": 1, "silver": 140 }, "slots": 2, "expBonus": 0.3, "note": "冒险家远征经验 +30%" },
+        { "level": 3, "reqChapter": 5, "cost": { "wood": 820, "iron": 400, "obsidian": 24, "crystal": 3, "silver": 340 }, "slots": 2, "expBonus": 0.5, "note": "远征经验 +50% · 自动凿取无昼曜石" }
+      ]
+    }
+  }
+}

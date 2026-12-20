@@ -1,0 +1,32 @@
+{
+  "starConfig": [
+    { "star": 1, "label": "★1 见习佣兵", "statMult": 1.0, "skillMult": 1.0, "bonusCharge": 0, "upgradeReqLv": 1, "reqChapter": 1, "cost": null },
+    { "star": 2, "label": "★2 精锐冒险家", "statMult": 1.22, "skillMult": 1.08, "bonusCharge": 0, "upgradeReqLv": 2, "reqChapter": 1, "cost": { "iron": 40, "silver": 50, "crystal": 0 } },
+    { "star": 3, "label": "★3 老练猎渊者", "statMult": 1.48, "skillMult": 1.18, "bonusCharge": 0, "upgradeReqLv": 4, "reqChapter": 2, "cost": { "iron": 85, "copper": 18, "silver": 120, "crystal": 1 } },
+    { "star": 4, "label": "★4 渊底名宿", "statMult": 1.8, "skillMult": 1.3, "bonusCharge": 1, "upgradeReqLv": 6, "reqChapter": 3, "cost": { "iron": 150, "steel": 22, "silver": 240, "crystal": 3 } },
+    { "star": 5, "label": "★5 燃火传奇", "statMult": 2.2, "skillMult": 1.45, "bonusCharge": 1, "upgradeReqLv": 8, "reqChapter": 5, "cost": { "iron": 240, "amber": 18, "obsidian": 20, "silver": 420, "crystal": 5 } }
+  ],
+  "recruitCosts": {
+    "standard": { "ration": 20, "iron": 12, "silver": 0, "star": 1, "reqChapter": 1, "label": "常规雇佣（★1）" },
+    "elite": { "ration": 40, "iron": 25, "copper": 10, "silver": 80, "star": 2, "reqChapter": 2, "label": "精锐雇佣（★2 · 2章开）" }
+  },
+  "templates": [
+    { "code": "iron_bulwark", "name": "铁壁重盾卫", "classId": "shield", "trait": "铁甲专精 · 护甲 +1", "bonus": { "arm": 1 } },
+    { "code": "abyss_warden", "name": "守渊圣盾", "classId": "shield", "trait": "重装体魄 · 生命 +10", "bonus": { "hp": 10 } },
+    { "code": "basalt_vanguard", "name": "黑岩先锋", "classId": "shield", "trait": "迅捷格挡 · 速度 +1 生命 +5", "bonus": { "spd": 1, "hp": 5 } },
+    { "code": "night_falcon", "name": "夜隼重弩手", "classId": "crossbow", "trait": "精准弦狙 · 暴击 +5%", "bonus": { "crit": 0.05 } },
+    { "code": "alley_sniper", "name": "暗巷游侠", "classId": "crossbow", "trait": "疾风连射 · 速度 +2", "bonus": { "spd": 2 } },
+    { "code": "raven_hunter", "name": "鸦羽猎手", "classId": "crossbow", "trait": "破甲强弓 · 攻击 +3", "bonus": { "atk": 3 } },
+    { "code": "flame_bearer", "name": "圣焰提灯使", "classId": "lantern", "trait": "长明油芯 · 初始灯火 +5%", "bonus": { "startTorch": 5 } },
+    { "code": "vigil_cleric", "name": "守夜司灯官", "classId": "lantern", "trait": "慈光医术 · 治疗效果 +12%", "bonus": { "healBonus": 0.12 } },
+    { "code": "pure_mendicant", "name": "净光苦行者", "classId": "lantern", "trait": "坚韧圣袍 · 生命 +8 护甲 +1", "bonus": { "hp": 8, "arm": 1 } },
+    { "code": "ember_arcanist", "name": "余烬秘术师", "classId": "pyro", "trait": "炽烈火星 · 灼烧率 +15%", "bonus": { "burnChance": 0.15 } },
+    { "code": "ash_pyromancer", "name": "灰烬纵火官", "classId": "pyro", "trait": "爆炎魔导 · 攻击 +3", "bonus": { "atk": 3 } },
+    { "code": "char_warlock", "name": "焦骨燃术士", "classId": "pyro", "trait": "幽火疾施 · 速度 +1 暴击 +4%", "bonus": { "spd": 1, "crit": 0.04 } }
+  ],
+  "specialTemplates": [
+    { "code": "sunken_ferryman", "name": "沉市渡客", "classId": "crossbow", "trait": "【沉市盟约】黑水暗行 · 攻+4 暴+8% 速+2", "bonus": { "atk": 4, "crit": 0.08, "spd": 2 } },
+    { "code": "golem_artificer", "name": "铁偶操偶师", "classId": "shield", "trait": "【铸渊盟约】重铁壁垒 · 血+22 甲+2", "bonus": { "hp": 22, "arm": 2 } },
+    { "code": "spore_channeler", "name": "菌海孢语者", "classId": "lantern", "trait": "【菌海盟约】微光共梦 · 治疗+20% 灯限+8%", "bonus": { "healBonus": 0.2, "startTorch": 8, "atk": 3 } }
+  ]
+}

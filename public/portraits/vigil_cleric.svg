@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#282624"/>
+      <stop offset="100%" stop-color="#111214"/>
+    </radialGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff0c7" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f09c4a" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#d66a2c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <circle cx="52" cy="164" r="95" fill="url(#lampGlow)"/>
+  <!-- Coat & Hood -->
+  <path d="M24 256 L48 164 Q128 134 208 168 L232 256 Z" fill="#2d2926" stroke="#0a0b0c" stroke-width="6"/>
+  <path d="M62 154 C54 78 86 34 134 36 C182 38 206 82 198 158 L166 176 L92 174 Z" fill="#36322f" stroke="#0a0b0c" stroke-width="6"/>
+  <!-- Iron-rimmed hood trim -->
+  <path d="M74 148 C68 88 94 52 132 52 C170 52 190 88 184 148" fill="none" stroke="#857b70" stroke-width="4"/>
+  <!-- Face -->
+  <path d="M88 94 C88 68 168 68 168 96 L162 146 Q128 172 94 146 Z" fill="#b88c6a" stroke="#0a0b0c" stroke-width="5"/>
+  <!-- Warm lantern light across left cheek -->
+  <path d="M90 96 L122 96 L118 156 Q96 148 92 136 Z" fill="#f09c4a" fill-opacity="0.28"/>
+  <!-- Stern brows, eyes, short beard -->
+  <path d="M98 104 L120 108 M136 108 L158 104" stroke="#1c1816" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="110" cy="114" r="3.5" fill="#181412"/>
+  <circle cx="146" cy="114" r="3.5" fill="#181412"/>
+  <path d="M128 112 L125 130 L133 130" fill="none" stroke="#5e412d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M94 134 Q128 168 162 134 L156 154 Q128 174 100 154 Z" fill="#3a332e" stroke="#0a0b0c" stroke-width="3"/>
+  <path d="M114 142 Q128 146 142 142" fill="none" stroke="#181412" stroke-width="3"/>
+  <!-- Hanging brass censer lantern foreground left -->
+  <line x1="56" y1="126" x2="56" y2="152" stroke="#d8c7a3" stroke-width="3"/>
+  <rect x="38" y="152" width="36" height="48" rx="8" fill="#231f1a" stroke="#d8a256" stroke-width="4"/>
+  <path d="M56 162 C62 172 64 182 56 190 C48 182 50 172 56 162 Z" fill="#fff0c7"/>
+</svg>

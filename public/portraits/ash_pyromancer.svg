@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#2e211b"/>
+      <stop offset="100%" stop-color="#111214"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <circle cx="48" cy="176" r="105" fill="#d66a2c" fill-opacity="0.22"/>
+  <!-- Waxed fireproof coat -->
+  <path d="M22 256 L46 164 Q128 144 210 166 L234 256 Z" fill="#332722" stroke="#0a0b0c" stroke-width="6"/>
+  <!-- Fire-oil vials across chest strap -->
+  <line x1="68" y1="162" x2="184" y2="252" stroke="#5c4330" stroke-width="14"/>
+  <rect x="86" y="182" width="14" height="28" rx="5" fill="#d66a2c" stroke="#f0d399" stroke-width="2.5" transform="rotate(-18 93 196)"/>
+  <rect x="116" y="204" width="14" height="28" rx="5" fill="#f09c4a" stroke="#f0d399" stroke-width="2.5" transform="rotate(-18 123 218)"/>
+  <!-- Singed messy dark hair -->
+  <path d="M72 138 C64 76 86 42 128 42 C172 42 194 78 184 142 L172 152 L84 152 Z" fill="#1d1918" stroke="#0a0b0c" stroke-width="5"/>
+  <!-- Face -->
+  <path d="M90 92 C90 68 166 68 166 92 L160 144 Q128 166 96 144 Z" fill="#c79774" stroke="#0a0b0c" stroke-width="5"/>
+  <path d="M92 94 L118 94 L114 152 Q96 144 92 134 Z" fill="#f09c4a" fill-opacity="0.26"/>
+  <!-- Brass soot goggles pushed up on forehead -->
+  <rect x="86" y="64" width="84" height="26" rx="10" fill="#4f3e2e" stroke="#0a0b0c" stroke-width="4"/>
+  <circle cx="108" cy="77" r="13" fill="#2c3336" stroke="#d9a94e" stroke-width="4"/>
+  <circle cx="148" cy="77" r="13" fill="#2c3336" stroke="#d9a94e" stroke-width="4"/>
+  <circle cx="105" cy="74" r="4" fill="#f09c4a" fill-opacity="0.7"/>
+  <circle cx="145" cy="74" r="4" fill="#f09c4a" fill-opacity="0.7"/>
+  <!-- Fierce eyes & confident grin -->
+  <path d="M100 106 L118 110 M138 110 L156 106" stroke="#1c1512" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="110" cy="116" r="3.5" fill="#181210"/>
+  <circle cx="146" cy="116" r="3.5" fill="#181210"/>
+  <path d="M114 136 Q128 146 144 134" fill="none" stroke="#47261a" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

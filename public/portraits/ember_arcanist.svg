@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#2c1f1a"/>
+      <stop offset="100%" stop-color="#111214"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3c4"/>
+      <stop offset="40%" stop-color="#f09c4a"/>
+      <stop offset="100%" stop-color="#d66a2c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <!-- Pointed dark mage cowl -->
+  <path d="M24 256 L50 156 Q128 134 206 156 L232 256 Z" fill="#2c1d19" stroke="#0a0b0c" stroke-width="6"/>
+  <path d="M62 158 L92 48 L128 24 L166 50 L194 158 Z" fill="#3a231c" stroke="#0a0b0c" stroke-width="6"/>
+  <!-- Deep shadow inside cowl -->
+  <path d="M84 148 C82 90 100 66 128 66 C156 66 174 90 172 148 Q128 172 84 148 Z" fill="#120e0d" stroke="#0a0b0c" stroke-width="4"/>
+  <!-- Glowing ember eyes inside hood -->
+  <path d="M100 112 L118 116 L102 120 Z" fill="#f09c4a"/>
+  <path d="M156 112 L138 116 L154 120 Z" fill="#f09c4a"/>
+  <!-- Brass furnace-rune collar -->
+  <path d="M74 156 Q128 192 182 156 L192 184 Q128 222 64 184 Z" fill="#593f28" stroke="#0a0b0c" stroke-width="5"/>
+  <path d="M92 174 L106 184 M128 182 L128 198 M164 174 L150 184" stroke="#f09c4a" stroke-width="3" stroke-linecap="round"/>
+  <!-- Floating swirling ember sphere -->
+  <circle cx="62" cy="186" r="44" fill="url(#orb)"/>
+  <circle cx="62" cy="186" r="14" fill="#fff1c2"/>
+  <path d="M40 176 Q62 152 84 176" fill="none" stroke="#f09c4a" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,511 @@
+{
+  "normal": [
+    {
+      "id": "E01",
+      "name": "井壁湿虫",
+      "sprite": "crawler",
+      "layers": [1],
+      "stats": { "hp": 38, "atk": 10, "arm": 1, "spd": 8 },
+      "intents": [
+        { "type": "attack", "label": "撕咬", "mult": 1.0, "target": "weighted" },
+        { "type": "attack", "label": "吐粘液", "mult": 0.8, "target": "weighted" }
+      ]
+    },
+    {
+      "id": "E02",
+      "name": "锈钉鼠",
+      "sprite": "crawler",
+      "layers": [1],
+      "stats": { "hp": 30, "atk": 12, "arm": 0, "spd": 13 },
+      "intents": [
+        { "type": "attack", "label": "偷袭后排", "mult": 1.0, "target": "back" },
+        { "type": "attack", "label": "啃咬", "mult": 1.0, "target": "weighted" }
+      ]
+    },
+    {
+      "id": "E03",
+      "name": "湿衣游魂",
+      "sprite": "wraith",
+      "layers": [1, 2],
+      "stats": { "hp": 46, "atk": 11, "arm": 2, "spd": 9 },
+      "intents": [
+        { "type": "attack", "label": "寒触", "mult": 0.9, "target": "weighted" },
+        { "type": "drain_torch", "label": "吹灯(-5%)", "mult": 0.6, "torchDrain": 5, "target": "weighted" }
+      ]
+    },
+    {
+      "id": "E04",
+      "name": "废铁甲壳虫",
+      "sprite": "armored",
+      "layers": [1, 2],
+      "stats": { "hp": 52, "atk": 9, "arm": 5, "spd": 6 },
+      "intents": [
+        { "type": "shield", "label": "硬壳(+14盾)", "shield": 14 },
+        { "type": "attack", "label": "重撞", "mult": 1.1, "target": "front" }
+      ]
+    },
+    {
+      "id": "E05",
+      "name": "掘井工骸",
+      "sprite": "armored",
+      "layers": [2],
+      "stats": { "hp": 64, "atk": 15, "arm": 2, "spd": 9 },
+      "intents": [
+        { "type": "attack", "label": "镐击前排", "mult": 1.0, "target": "front" },
+        { "type": "charge", "label": "蓄力高举", "warning": "下回合重劈前排" },
+        { "type": "heavy", "label": "重劈前排", "mult": 1.6, "target": "front" }
+      ]
+    },
+    {
+      "id": "E06",
+      "name": "暗巷弩傀",
+      "sprite": "sniper",
+      "layers": [2, 3],
+      "stats": { "hp": 48, "atk": 16, "arm": 1, "spd": 12 },
+      "intents": [
+        { "type": "charge", "label": "瞄准弱者", "warning": "下回合狙击低血" },
+        { "type": "heavy", "label": "冷箭狙击", "mult": 1.4, "target": "lowest" }
+      ]
+    },
+    {
+      "id": "E07",
+      "name": "黑水蛭",
+      "sprite": "serpent",
+      "layers": [1, 2],
+      "stats": { "hp": 44, "atk": 11, "arm": 0, "spd": 10 },
+      "intents": [
+        { "type": "lifesteal", "label": "吸血", "mult": 1.0, "target": "weighted" },
+        { "type": "aoe", "label": "喷洒黑水", "mult": 0.55 }
+      ]
+    },
+    {
+      "id": "E08",
+      "name": "碎砖石灵",
+      "sprite": "armored",
+      "layers": [2],
+      "stats": { "hp": 72, "atk": 13, "arm": 4, "spd": 5 },
+      "intents": [
+        { "type": "shield", "label": "护墙(+16盾)", "shield": 16, "taunt": true },
+        { "type": "aoe", "label": "碎石砸地", "mult": 0.75 }
+      ]
+    },
+    {
+      "id": "E09",
+      "name": "窃油鬼",
+      "sprite": "wraith",
+      "layers": [2, 3],
+      "stats": { "hp": 50, "atk": 12, "arm": 1, "spd": 14 },
+      "intents": [
+        { "type": "stealth_torch", "label": "窃油潜行(-8%)", "torchDrain": 8 },
+        { "type": "attack", "label": "暗中扑击", "mult": 1.2, "target": "back" }
+      ]
+    },
+    {
+      "id": "E10",
+      "name": "霉菌行者",
+      "sprite": "wraith",
+      "layers": [2, 3],
+      "stats": { "hp": 68, "atk": 14, "arm": 1, "spd": 8 },
+      "deathBurst": 12,
+      "intents": [
+        { "type": "aoe", "label": "散播孢子", "mult": 0.65 },
+        { "type": "attack", "label": "枯枝抽打", "mult": 1.0, "target": "weighted" }
+      ]
+    },
+    {
+      "id": "E11",
+      "name": "残烛虫",
+      "sprite": "crawler",
+      "layers": [3],
+      "stats": { "hp": 42, "atk": 12, "arm": 1, "spd": 11 },
+      "intents": [
+        { "type": "lantern_rot", "label": "灯蚀", "mult": 0.7, "target": "weighted" },
+        { "type": "attack", "label": "扑火撕咬", "mult": 1.1, "target": "weighted" }
+      ]
+    },
+    {
+      "id": "E12",
+      "name": "旧井守卒",
+      "sprite": "armored",
+      "layers": [3],
+      "stats": { "hp": 82, "atk": 17, "arm": 4, "spd": 9 },
+      "intents": [
+        { "type": "shield", "label": "举盾(+18盾)", "shield": 18 },
+        { "type": "sunder", "label": "破甲枪", "mult": 1.1, "target": "front" }
+      ]
+    },
+    {
+      "id": "E13",
+      "name": "铁锈爬虫",
+      "sprite": "crawler",
+      "layers": [1],
+      "stats": { "hp": 42, "atk": 11, "arm": 3, "spd": 7 },
+      "intents": [
+        { "type": "sunder", "label": "锈颚破甲", "mult": 0.9, "target": "front" },
+        { "type": "shield", "label": "缩壳(+12盾)", "shield": 12 }
+      ]
+    },
+    {
+      "id": "E14",
+      "name": "井底灯蛾",
+      "sprite": "wraith",
+      "layers": [1, 2],
+      "stats": { "hp": 34, "atk": 10, "arm": 0, "spd": 15 },
+      "intents": [
+        { "type": "drain_torch", "label": "扑灯(-6%)", "mult": 0.7, "torchDrain": 6, "target": "weighted" },
+        { "type": "aoe", "label": "灰鳞磷粉", "mult": 0.6 }
+      ]
+    },
+    {
+      "id": "E15",
+      "name": "腐木傀儡",
+      "sprite": "armored",
+      "layers": [1, 2],
+      "stats": { "hp": 58, "atk": 12, "arm": 2, "spd": 6 },
+      "intents": [
+        { "type": "attack", "label": "枯木重挥", "mult": 1.1, "target": "front" },
+        { "type": "lifesteal", "label": "根须汲血", "mult": 0.9, "target": "weighted" }
+      ]
+    },
+    {
+      "id": "E16",
+      "name": "黑水溺卒",
+      "sprite": "armored",
+      "layers": [2],
+      "stats": { "hp": 68, "atk": 14, "arm": 3, "spd": 9 },
+      "intents": [
+        { "type": "attack", "label": "寒铁刺矛", "mult": 1.05, "target": "front" },
+        { "type": "sap_charge", "label": "黑水拖曳(-充能)", "mult": 0.65 }
+      ]
+    },
+    {
+      "id": "E17",
+      "name": "断链疯狗",
+      "sprite": "serpent",
+      "layers": [2],
+      "stats": { "hp": 52, "atk": 17, "arm": 1, "spd": 13 },
+      "intents": [
+        { "type": "attack", "label": "突袭后排", "mult": 1.0, "target": "back" },
+        { "type": "heavy", "label": "疯狂撕咬", "mult": 1.35, "target": "lowest" }
+      ]
+    },
+    {
+      "id": "E18",
+      "name": "铜铃假商",
+      "sprite": "sniper",
+      "layers": [2, 3],
+      "stats": { "hp": 62, "atk": 15, "arm": 2, "spd": 11 },
+      "intents": [
+        { "type": "stealth_torch", "label": "熄铃隐匿(-5%)", "torchDrain": 5 },
+        { "type": "heavy", "label": "暗刃背刺", "mult": 1.35, "target": "back" }
+      ]
+    },
+    {
+      "id": "E19",
+      "name": "煤灰祭司",
+      "sprite": "wraith",
+      "layers": [3],
+      "stats": { "hp": 58, "atk": 15, "arm": 2, "spd": 10 },
+      "intents": [
+        { "type": "aoe_torch", "label": "煤灰咒(-5%灯)", "mult": 0.7, "torchDrain": 5 },
+        { "type": "shield", "label": "灰幕护佑(+20盾)", "shield": 20 }
+      ]
+    },
+    {
+      "id": "E20",
+      "name": "熔渣铁卫",
+      "sprite": "armored",
+      "layers": [3],
+      "stats": { "hp": 92, "atk": 18, "arm": 5, "spd": 7 },
+      "intents": [
+        { "type": "shield", "label": "厚渣盾(+22盾)", "shield": 22, "taunt": true },
+        { "type": "charge", "label": "铁锤蓄势", "warning": "下回合重砸前排" },
+        { "type": "heavy", "label": "熔渣重砸", "mult": 1.6, "target": "front" }
+      ]
+    }
+  ],
+  "elites": [
+    {
+      "id": "EL01",
+      "name": "失控矿灯",
+      "sprite": "wraith",
+      "layers": [1, 2],
+      "stats": { "hp": 125, "atk": 16, "arm": 3, "spd": 10 },
+      "intents": [
+        { "type": "aoe_torch", "label": "灼光(-6%灯)", "mult": 0.75, "torchDrain": 6 },
+        { "type": "charge", "label": "过载蓄力", "warning": "下回合爆闪(打断自损25)" },
+        { "type": "heavy_aoe", "label": "炽热爆闪", "mult": 1.25 }
+      ]
+    },
+    {
+      "id": "EL02",
+      "name": "铁链盲犬",
+      "sprite": "serpent",
+      "layers": [2],
+      "stats": { "hp": 145, "atk": 20, "arm": 2, "spd": 12 },
+      "intents": [
+        { "type": "sunder", "label": "锁链撕扯(破甲)", "mult": 1.1, "target": "front" },
+        { "type": "heavy", "label": "狂扑撕咬", "mult": 1.5, "target": "front" },
+        { "type": "rest", "label": "剧烈喘息", "desc": "本回合不攻击" }
+      ]
+    },
+    {
+      "id": "EL03",
+      "name": "黑水拾荒者",
+      "sprite": "sniper",
+      "layers": [2, 3],
+      "stats": { "hp": 135, "atk": 18, "arm": 3, "spd": 11 },
+      "intents": [
+        { "type": "sap_charge", "label": "抛掷锈网(-充能)", "mult": 0.7 },
+        { "type": "attack", "label": "抄掠重击", "mult": 1.3, "target": "weighted" }
+      ]
+    },
+    {
+      "id": "EL04",
+      "name": "井道腐尸官",
+      "sprite": "armored",
+      "layers": [3],
+      "stats": { "hp": 175, "atk": 21, "arm": 4, "spd": 8 },
+      "intents": [
+        { "type": "summon", "label": "召役(湿虫)", "summonId": "E01" },
+        { "type": "heavy", "label": "腐朽重锤", "mult": 1.5, "target": "front" },
+        { "type": "attack", "label": "骨杖挥砸", "mult": 1.1, "target": "weighted" }
+      ]
+    },
+    {
+      "id": "EL05",
+      "name": "溺水闸卫",
+      "sprite": "armored",
+      "layers": [1, 2],
+      "stats": { "hp": 158, "atk": 19, "arm": 4, "spd": 9 },
+      "intents": [
+        { "type": "sunder", "label": "铁闸撞击(破甲)", "mult": 1.15, "target": "front" },
+        { "type": "shield", "label": "封闸铁壁(+26盾)", "shield": 26 },
+        { "type": "aoe", "label": "黑潮涌浪", "mult": 0.9 }
+      ]
+    },
+    {
+      "id": "EL06",
+      "name": "枯井盲蛇",
+      "sprite": "serpent",
+      "layers": [2, 3],
+      "stats": { "hp": 152, "atk": 21, "arm": 2, "spd": 13 },
+      "intents": [
+        { "type": "drain_torch", "label": "吞光蛇吻(-10%灯)", "mult": 0.95, "torchDrain": 10, "target": "weighted" },
+        { "type": "charge", "label": "盘身嘶鸣", "warning": "下回合毒牙狙击!" },
+        { "type": "heavy", "label": "毒牙贯咬", "mult": 1.55, "target": "lowest" }
+      ]
+    },
+    {
+      "id": "EL07",
+      "name": "失控锻锤偶",
+      "sprite": "armored",
+      "layers": [3],
+      "stats": { "hp": 190, "atk": 23, "arm": 5, "spd": 7 },
+      "intents": [
+        { "type": "attack", "label": "锻锤震击", "mult": 1.15, "target": "front" },
+        { "type": "charge", "label": "蒸汽过载", "warning": "下回合炽热铁浪!" },
+        { "type": "heavy_aoe", "label": "炽热铁浪", "mult": 1.25 }
+      ]
+    },
+    {
+      "id": "EL08",
+      "name": "暗影抄掠官",
+      "sprite": "sniper",
+      "layers": [2, 3],
+      "stats": { "hp": 142, "atk": 20, "arm": 2, "spd": 14 },
+      "intents": [
+        { "type": "stealth_torch", "label": "影步窃油(-8%灯)", "torchDrain": 8 },
+        { "type": "sunder", "label": "破甲连斩", "mult": 1.25, "target": "back" }
+      ]
+    }
+  ],
+  "bosses": {
+    "ch1_boss": {
+      "id": "B01",
+      "name": "缺灯者",
+      "sprite": "boss",
+      "title": "第一章首领 · 枯井深处",
+      "stats": { "hp": 280, "atk": 22, "arm": 4, "spd": 10 },
+      "intents": [
+        { "type": "drain_torch", "label": "摸黑试探(-8%灯)", "mult": 1.0, "torchDrain": 8, "target": "front" },
+        { "type": "boss_charge", "label": "熄火蓄力(+20盾)", "shield": 20, "warning": "下回合重砸前排+破甲!" },
+        { "type": "boss_smash", "label": "熄火重砸(170%)", "mult": 1.7, "target": "front" },
+        { "type": "boss_summon", "label": "唤暗(召残烛虫+群伤)", "mult": 0.65, "summonId": "E11" }
+      ]
+    },
+    "MB02": {
+      "id": "MB02",
+      "name": "黑市剥皮秤手",
+      "sprite": "sniper",
+      "title": "第二章守关 · 暗渠码头",
+      "stats": { "hp": 220, "atk": 24, "arm": 3, "spd": 12 },
+      "intents": [
+        { "type": "sunder", "label": "倒钩铁秤(破甲)", "mult": 1.15, "target": "front" },
+        { "type": "sap_charge", "label": "黑水税网(-充能)", "mult": 0.8 },
+        { "type": "heavy", "label": "割肉称重", "mult": 1.5, "target": "lowest" }
+      ]
+    },
+    "B02": {
+      "id": "B02",
+      "name": "收债的铜像",
+      "sprite": "boss",
+      "title": "第二章首领 · 沉市金库",
+      "stats": { "hp": 390, "atk": 27, "arm": 7, "spd": 9 },
+      "intents": [
+        { "type": "shield", "label": "天平校准(+32盾)", "shield": 32 },
+        { "type": "boss_charge", "label": "加计复利蓄力", "shield": 25, "warning": "下回合天平重压!" },
+        { "type": "boss_smash", "label": "司税清缴(175%)", "mult": 1.75, "target": "front" },
+        { "type": "aoe", "label": "铜币暴雨", "mult": 0.85 }
+      ]
+    },
+    "MB03": {
+      "id": "MB03",
+      "name": "试作火偶·零号",
+      "sprite": "armored",
+      "title": "第三章守关 · 总装间",
+      "stats": { "hp": 290, "atk": 29, "arm": 6, "spd": 8 },
+      "intents": [
+        { "type": "attack", "label": "熔铁重拳", "mult": 1.15, "target": "front" },
+        { "type": "charge", "label": "炉心过载", "warning": "下回合全屏铁浪!" },
+        { "type": "heavy_aoe", "label": "炽焰泄压", "mult": 1.3 }
+      ]
+    },
+    "B03": {
+      "id": "B03",
+      "name": "无面炉主",
+      "sprite": "boss",
+      "title": "第三章首领 · 铸渊主炉",
+      "stats": { "hp": 510, "atk": 33, "arm": 7, "spd": 10 },
+      "intents": [
+        { "type": "sunder", "label": "赤红巨钳(破甲)", "mult": 1.2, "target": "front" },
+        { "type": "boss_charge", "label": "重铸炉心(+40盾)", "shield": 40, "warning": "下回合锻锤砸击!" },
+        { "type": "boss_smash", "label": "天炉重锻(180%)", "mult": 1.8, "target": "front" },
+        { "type": "boss_summon", "label": "唤铁偶+热浪", "mult": 0.75, "summonId": "E20" }
+      ]
+    },
+    "MB04": {
+      "id": "MB04",
+      "name": "寄生提灯人",
+      "sprite": "wraith",
+      "title": "第四章守关 · 荧光林道",
+      "stats": { "hp": 340, "atk": 34, "arm": 4, "spd": 12 },
+      "intents": [
+        { "type": "drain_torch", "label": "蓝菌噬光(-10%灯)", "mult": 1.0, "torchDrain": 10, "target": "weighted" },
+        { "type": "aoe", "label": "致幻孢雾", "mult": 0.9 },
+        { "type": "lifesteal", "label": "根须汲命", "mult": 1.3, "target": "lowest" }
+      ]
+    },
+    "B04": {
+      "id": "B04",
+      "name": "共梦母株",
+      "sprite": "boss",
+      "title": "第四章首领 · 微光根海",
+      "stats": { "hp": 640, "atk": 38, "arm": 5, "spd": 11 },
+      "intents": [
+        { "type": "aoe_torch", "label": "共梦浪潮(-8%灯)", "mult": 0.85, "torchDrain": 8 },
+        { "type": "boss_charge", "label": "根系盘结(+50盾)", "shield": 50, "warning": "下回合梦魇绞杀!" },
+        { "type": "boss_smash", "label": "梦魇绞杀(180%)", "mult": 1.8, "target": "front" },
+        { "type": "boss_summon", "label": "散播子株", "mult": 0.7, "summonId": "E10" }
+      ]
+    },
+    "MB05": {
+      "id": "MB05",
+      "name": "禁卫双子·昼盾夜矛",
+      "sprite": "armored",
+      "title": "第五章守关 · 禁卫长厅",
+      "stats": { "hp": 430, "atk": 40, "arm": 8, "spd": 12 },
+      "intents": [
+        { "type": "shield", "label": "昼盾光壁(+45盾)", "shield": 45 },
+        { "type": "sunder", "label": "夜矛穿甲", "mult": 1.35, "target": "back" },
+        { "type": "heavy", "label": "双子合击", "mult": 1.6, "target": "front" }
+      ]
+    },
+    "B05": {
+      "id": "B05",
+      "name": "守日大臣",
+      "sprite": "boss",
+      "title": "第五章首领 · 永夜御座",
+      "stats": { "hp": 780, "atk": 44, "arm": 8, "spd": 12 },
+      "intents": [
+        { "type": "sap_charge", "label": "旧王敕令(-充能)", "mult": 0.9 },
+        { "type": "boss_charge", "label": "日晷倒转(+60盾)", "shield": 60, "warning": "下回合御前斩决!" },
+        { "type": "boss_smash", "label": "永夜裁决(185%)", "mult": 1.85, "target": "front" },
+        { "type": "heavy_aoe", "label": "黑曜星坠", "mult": 1.15 }
+      ]
+    },
+    "B06": {
+      "id": "B06",
+      "name": "初代地日·裂心太阳",
+      "sprite": "boss",
+      "title": "最终首领 · 地日之心",
+      "stats": { "hp": 1050, "atk": 50, "arm": 9, "spd": 12 },
+      "intents": [
+        { "type": "aoe_torch", "label": "失控日冕(-10%灯)", "mult": 0.95, "torchDrain": 10 },
+        { "type": "boss_charge", "label": "裂心聚变(+75盾)", "shield": 75, "warning": "下回合焚世日珥!" },
+        { "type": "boss_smash", "label": "焚世日珥(195%)", "mult": 1.95, "target": "front" },
+        { "type": "boss_summon", "label": "剥离火偶+余震", "mult": 0.9, "summonId": "E20" }
+      ]
+    },
+    "SB01": {
+      "id": "SB01",
+      "name": "枯井盲蛇·吞灯古蚓",
+      "sprite": "serpent",
+      "title": "第一章隐藏秘境首领",
+      "stats": { "hp": 250, "atk": 25, "arm": 3, "spd": 13 },
+      "intents": [
+        { "type": "drain_torch", "label": "吞光巨口(-12%灯)", "mult": 1.0, "torchDrain": 12, "target": "weighted" },
+        { "type": "charge", "label": "暗渠盘绕", "warning": "下回合毒牙暴击!" },
+        { "type": "heavy", "label": "盲蛇绝咬", "mult": 1.7, "target": "lowest" }
+      ]
+    },
+    "SB02": {
+      "id": "SB02",
+      "name": "溺金账房·无底债影",
+      "sprite": "wraith",
+      "title": "第二章隐藏秘境首领",
+      "stats": { "hp": 360, "atk": 30, "arm": 4, "spd": 13 },
+      "intents": [
+        { "type": "sap_charge", "label": "黑账抽魂(-充能)", "mult": 0.85 },
+        { "type": "lifesteal", "label": "黄金噬血", "mult": 1.3, "target": "front" },
+        { "type": "heavy_aoe", "label": "碎银风暴", "mult": 1.2 }
+      ]
+    },
+    "SB03": {
+      "id": "SB03",
+      "name": "熔铁巨蜥·吞炉之兽",
+      "sprite": "serpent",
+      "title": "第三章隐藏秘境首领",
+      "stats": { "hp": 480, "atk": 36, "arm": 7, "spd": 11 },
+      "intents": [
+        { "type": "sunder", "label": "熔岩利爪(破甲)", "mult": 1.25, "target": "front" },
+        { "type": "charge", "label": "吞炉蓄焰", "warning": "下回合岩浆吐息!" },
+        { "type": "heavy_aoe", "label": "岩浆吐息", "mult": 1.35 }
+      ]
+    },
+    "SB04": {
+      "id": "SB04",
+      "name": "掌炉人的镜像倒影",
+      "sprite": "wraith",
+      "title": "第四章隐藏秘境首领",
+      "stats": { "hp": 580, "atk": 41, "arm": 6, "spd": 13 },
+      "intents": [
+        { "type": "shield", "label": "镜像抵门(+55盾)", "shield": 55 },
+        { "type": "heavy", "label": "幻影定弦", "mult": 1.55, "target": "back" },
+        { "type": "aoe", "label": "倒影引燃", "mult": 1.05 }
+      ]
+    },
+    "SB05": {
+      "id": "SB05",
+      "name": "空王座的回响",
+      "sprite": "boss",
+      "title": "第五章隐藏秘境首领",
+      "stats": { "hp": 720, "atk": 46, "arm": 8, "spd": 13 },
+      "intents": [
+        { "type": "drain_torch", "label": "记忆燃尽(-12%灯)", "mult": 1.1, "torchDrain": 12, "target": "front" },
+        { "type": "boss_charge", "label": "旧日加冕(+65盾)", "shield": 65, "warning": "下回合王座镇压!" },
+        { "type": "heavy_aoe", "label": "王座镇压", "mult": 1.4 }
+      ]
+    }
+  }
+}

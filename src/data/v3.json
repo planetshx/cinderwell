@@ -1,0 +1,206 @@
+{
+  "affixes": [
+    { "id": "sharp", "name": "锋利", "tier": "common", "desc": "攻击 +3", "stats": { "atk": 3 } },
+    { "id": "sturdy", "name": "厚重", "tier": "common", "desc": "生命 +14", "stats": { "hp": 14 } },
+    { "id": "swift", "name": "迅捷", "tier": "common", "desc": "速度 +1 · 暴击 +3%", "stats": { "spd": 1, "crit": 0.03 } },
+    { "id": "plated", "name": "精工", "tier": "common", "desc": "护甲 +1 · 生命 +8", "stats": { "arm": 1, "hp": 8 } },
+    { "id": "leech", "name": "噬魂", "tier": "gold", "desc": "攻击 +4 · 普攻吸血", "stats": { "atk": 4 }, "special": "lifesteal_20" },
+    { "id": "blaze", "name": "炽心", "tier": "gold", "desc": "攻击 +4 · 灼烧伤害 +2/层", "stats": { "atk": 4, "burnBonus": 2 } },
+    { "id": "lamp", "name": "省油", "tier": "gold", "desc": "灯火上限 +8% · 生命 +16", "stats": { "torchCap": 8, "hp": 16 } },
+    { "id": "charged", "name": "蓄势", "tier": "gold", "desc": "速度 +2 · 开战初始充能 +1", "stats": { "spd": 2 }, "special": "start_charge_1" },
+    { "id": "lethal", "name": "致命", "tier": "gold", "desc": "暴击 +9% · 暴击伤害 +25%", "stats": { "crit": 0.09 }, "special": "crit_dmg_25" }
+  ],
+  "sets": [
+    {
+      "id": "set_flame",
+      "name": "焦炭烈焰套",
+      "itemIds": ["W04", "W09", "W12", "A05", "T07"],
+      "bonus2": { "desc": "2件：灼烧每层伤害 +2，攻击 +5", "atk": 5, "burnBonus": 2 },
+      "bonus3": { "desc": "3件：攻击额外 +8，引燃灼烧更猛烈", "atk": 8, "burnBonus": 3 }
+    },
+    {
+      "id": "set_warden",
+      "name": "守渊铁壁套",
+      "itemIds": ["W03", "A04", "A06", "A09", "A11", "T08"],
+      "bonus2": { "desc": "2件：生命 +30，护甲 +2", "hp": 30, "arm": 2 },
+      "bonus3": { "desc": "3件：护甲再 +3，受击反伤强化", "hp": 35, "arm": 3, "special": "thorns_5" }
+    },
+    {
+      "id": "set_owl",
+      "name": "暗影夜枭套",
+      "itemIds": ["W05", "W11", "W14", "A10", "T09", "T11"],
+      "bonus2": { "desc": "2件：速度 +2，暴击 +10%", "spd": 2, "crit": 0.1 },
+      "bonus3": { "desc": "3件：攻击 +10，暴击伤害 +25%", "atk": 10, "special": "crit_dmg_25" }
+    },
+    {
+      "id": "set_starfire",
+      "name": "星火地日套",
+      "itemIds": ["W13", "A12", "T12", "T13"],
+      "bonus2": { "desc": "2件：攻击 +14，生命 +55，灯限 +10%", "atk": 14, "hp": 55, "torchCap": 10 },
+      "bonus3": { "desc": "3件：攻击再 +18，护甲 +4，暴击 +10%", "atk": 18, "arm": 4, "crit": 0.1 }
+    }
+  ],
+  "synergies": [
+    {
+      "id": "syn_triangle",
+      "name": "栖火铁三角",
+      "icon": "🛡",
+      "desc": "含持盾+弩手+提灯：全队生命 +10%，护甲 +2",
+      "bonus": { "hpPct": 0.1, "arm": 2 }
+    },
+    {
+      "id": "syn_blaze",
+      "name": "炽焰焚渊",
+      "icon": "🔥",
+      "desc": "含引火+提灯：灼烧伤害 +2/层，初始灯火 +8%",
+      "bonus": { "burnBonus": 2, "torchCap": 8 }
+    },
+    {
+      "id": "syn_twin_bow",
+      "name": "双弦齐发",
+      "icon": "🏹",
+      "desc": "含 2 名及以上弩手：全队速度 +2，暴击 +12%",
+      "bonus": { "spd": 2, "crit": 0.12 }
+    },
+    {
+      "id": "syn_fortress",
+      "name": "铜墙铁壁",
+      "icon": "🧱",
+      "desc": "含 2 名及以上持盾：全队生命 +14%，护甲 +3",
+      "bonus": { "hpPct": 0.14, "arm": 3 }
+    },
+    {
+      "id": "syn_pact",
+      "name": "异脉同盟",
+      "icon": "✨",
+      "desc": "含势力特殊冒险家：战斗掉银 +20%，攻击 +5",
+      "bonus": { "atk": 5, "silverPct": 0.2 }
+    }
+  ],
+  "weathers": [
+    {
+      "id": "warm_vein",
+      "name": "地脉晴暖",
+      "icon": "☀️",
+      "desc": "全城挂机产出 +20%，手动采集冷却 -15%",
+      "idleMult": 1.2,
+      "gatherCdMult": 0.85,
+      "critBonus": 0,
+      "shopDiscount": 0
+    },
+    {
+      "id": "ember_surge",
+      "name": "火脉喷涌",
+      "icon": "🔥",
+      "desc": "手采暴击率 +15%，工坊重铸出金词条概率翻倍",
+      "idleMult": 1.05,
+      "gatherCdMult": 1.0,
+      "critBonus": 0.15,
+      "shopDiscount": 0
+    },
+    {
+      "id": "black_tide",
+      "name": "黑水湿潮",
+      "icon": "🌧",
+      "desc": "井口集市买价 -10%，深井战斗行银 +15%",
+      "idleMult": 1.0,
+      "gatherCdMult": 1.0,
+      "critBonus": 0,
+      "shopDiscount": 0.1
+    },
+    {
+      "id": "cold_night",
+      "name": "长夜寒潮",
+      "icon": "❄️",
+      "desc": "寒意逼人，但「鼓风旺火」每次额外凝结 +1 炉晶！",
+      "idleMult": 0.92,
+      "gatherCdMult": 1.0,
+      "critBonus": 0,
+      "shopDiscount": 0
+    }
+  ],
+  "hearthRunes": [
+    {
+      "id": "rune_lamp",
+      "name": "恒明灯纹",
+      "icon": "🕯",
+      "maxLevel": 5,
+      "perLevelDesc": "每级下井初始与上限灯火 +5%",
+      "costs": [
+        { "crystal": 1, "iron": 35, "silver": 60 },
+        { "crystal": 2, "copper": 14, "silver": 120 },
+        { "crystal": 3, "steel": 16, "silver": 200 },
+        { "crystal": 4, "amber": 18, "silver": 320 },
+        { "crystal": 6, "obsidian": 18, "starshard": 10, "silver": 480 }
+      ]
+    },
+    {
+      "id": "rune_wealth",
+      "name": "聚财账纹",
+      "icon": "🪙",
+      "maxLevel": 5,
+      "perLevelDesc": "每级战斗掉落行银 +8%",
+      "costs": [
+        { "crystal": 1, "iron": 35, "silver": 60 },
+        { "crystal": 2, "copper": 14, "silver": 120 },
+        { "crystal": 3, "steel": 16, "silver": 200 },
+        { "crystal": 4, "amber": 18, "silver": 320 },
+        { "crystal": 6, "obsidian": 18, "starshard": 10, "silver": 480 }
+      ]
+    },
+    {
+      "id": "rune_vital",
+      "name": "淬体炉纹",
+      "icon": "❤️",
+      "maxLevel": 5,
+      "perLevelDesc": "每级全体冒险家生命 +14",
+      "costs": [
+        { "crystal": 1, "iron": 40, "silver": 70 },
+        { "crystal": 2, "copper": 16, "silver": 135 },
+        { "crystal": 3, "steel": 18, "silver": 220 },
+        { "crystal": 4, "amber": 20, "silver": 340 },
+        { "crystal": 6, "obsidian": 20, "starshard": 12, "silver": 520 }
+      ]
+    },
+    {
+      "id": "rune_might",
+      "name": "锋锐火纹",
+      "icon": "⚔️",
+      "maxLevel": 5,
+      "perLevelDesc": "每级全体冒险家攻击 +4",
+      "costs": [
+        { "crystal": 1, "iron": 40, "silver": 70 },
+        { "crystal": 2, "copper": 16, "silver": 135 },
+        { "crystal": 3, "steel": 18, "silver": 220 },
+        { "crystal": 4, "amber": 20, "silver": 340 },
+        { "crystal": 6, "obsidian": 20, "starshard": 12, "silver": 520 }
+      ]
+    }
+  ],
+  "patrolRoutes": [
+    { "id": "patrol_ch1", "chapter": 1, "name": "枯井外廊巡逻", "durationSec": 300, "metal": "iron", "metalAmt": 16, "silver": 45, "ration": 12, "exp": 45 },
+    { "id": "patrol_ch2", "chapter": 2, "name": "沉市浅滩打捞", "durationSec": 420, "metal": "copper", "metalAmt": 14, "silver": 75, "ration": 16, "exp": 75 },
+    { "id": "patrol_ch3", "chapter": 3, "name": "铸渊渣道拾钢", "durationSec": 540, "metal": "steel", "metalAmt": 14, "silver": 110, "ration": 20, "exp": 115 },
+    { "id": "patrol_ch4", "chapter": 4, "name": "菌海边缘采珀", "durationSec": 660, "metal": "amber", "metalAmt": 14, "silver": 150, "ration": 24, "exp": 160 },
+    { "id": "patrol_ch5", "chapter": 5, "name": "无昼回廊拾曜", "durationSec": 780, "metal": "obsidian", "metalAmt": 14, "silver": 200, "ration": 28, "exp": 220 },
+    { "id": "patrol_ch6", "chapter": 6, "name": "地日外环收星", "durationSec": 900, "metal": "starshard", "metalAmt": 14, "silver": 260, "ration": 32, "exp": 300 }
+  ],
+  "achievements": [
+    { "id": "ach_first_run", "title": "初探井底", "desc": "完成首次深井远征", "reward": { "silver": 60, "crystal": 1 } },
+    { "id": "ach_ch1", "title": "枯井重明", "desc": "通关第一章《枯井》", "reward": { "silver": 90, "crystal": 1 } },
+    { "id": "ach_ch3", "title": "锻渊行者", "desc": "通关第三章《铸渊》", "reward": { "silver": 160, "crystal": 2, "steel": 12 } },
+    { "id": "ach_ch6", "title": "长夜终结", "desc": "通关第六章《地日之心》", "reward": { "silver": 360, "crystal": 4, "starshard": 15 } },
+    { "id": "ach_dark_save", "title": "绝境复燃", "desc": "在 0% 灯火盲行状态下成功重新点亮提灯", "reward": { "silver": 120, "crystal": 2 } },
+    { "id": "ach_workshop_max", "title": "天工开物", "desc": "将锻造工坊升至满级 Lv.6", "reward": { "silver": 240, "crystal": 3 } },
+    { "id": "ach_resident_master", "title": "长明宗师", "desc": "将任意栖火城居民培养至 Lv.6", "reward": { "silver": 200, "crystal": 2 } },
+    { "id": "ach_star5", "title": "五星传奇", "desc": "将任意冒险家升星至 ★★★★★", "reward": { "silver": 260, "crystal": 3 } },
+    { "id": "ach_gold_affix", "title": "淬火天成", "desc": "通过重铸或打造获得带稀有金词条的装备", "reward": { "silver": 100, "crystal": 1 } },
+    { "id": "ach_set_active", "title": "套装共鸣", "desc": "为任意冒险家凑齐 2 件以上装备套装", "reward": { "silver": 120, "crystal": 1 } },
+    { "id": "ach_event_5", "title": "渊底奇闻", "desc": "累计完成 5 次井下奇遇事件", "reward": { "silver": 110, "crystal": 1 } },
+    { "id": "ach_relic_3", "title": "秘境寻宝人", "desc": "收集 3 件秘境遗物", "reward": { "silver": 180, "crystal": 2 } },
+    { "id": "ach_patrol_3", "title": "稳健后勤", "desc": "累计完成 3 次浅井巡逻委托", "reward": { "silver": 110, "iron": 40 } },
+    { "id": "ach_dice_jackpot", "title": "三灯同明", "desc": "在七两的灯火骰盅摇出三灯大奖", "reward": { "silver": 150, "crystal": 2 } },
+    { "id": "ach_codex_15", "title": "栖火博物志", "desc": "图鉴累计点亮 15 种魔物或装备", "reward": { "silver": 180, "crystal": 2 } },
+    { "id": "ach_endless_3", "title": "无尽深潜", "desc": "攻克无尽井深第 3 层", "reward": { "silver": 320, "crystal": 4, "starshard": 18 } }
+  ]
+}

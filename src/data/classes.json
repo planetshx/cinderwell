@@ -1,0 +1,249 @@
+{
+  "classes": {
+    "shield": {
+      "id": "shield",
+      "name": "持盾者",
+      "role": "前排 · 承伤 / 嘲讽",
+      "preferredPos": "front",
+      "baseStats": { "hp": 90, "atk": 10, "arm": 4, "spd": 9, "crit": 0.05 },
+      "growth": { "hp": 12, "atk": 2, "arm": 0.5, "spd": 0.2 },
+      "maxCharge": 3,
+      "skill": {
+        "id": "hold_gate",
+        "name": "抵门",
+        "desc": "嘲讽全体敌人2回合，获得(22+20%最大生命)护盾，造成80%攻击伤害"
+      },
+      "passive": {
+        "name": "硬肩",
+        "desc": "位于前排时，受到的普通攻击伤害固定-2（保底1）"
+      },
+      "lv5Choices": [
+        { "id": "shield_reflect", "name": "重盾反震", "desc": "持盾受击时反伤6点" },
+        { "id": "shield_break", "name": "铁壁", "desc": "抵门额外附加目标【破甲】2回合" }
+      ],
+      "advanced": {
+        "id": "gatekeeper",
+        "name": "守门卫",
+        "bonus": { "hp": 30, "arm": 2 },
+        "desc": "【抵门】升级为【死守】：护盾+25%，生命<50%时回复15%最大生命"
+      },
+      "advChoices": [
+        {
+          "id": "gatekeeper",
+          "name": "守门卫",
+          "bonus": { "hp": 35, "arm": 2 },
+          "desc": "【抵门】升级为【死守】：护盾+25%，生命<50%时回复15%最大生命"
+        },
+        {
+          "id": "thorn_bulwark",
+          "name": "荆棘铁壁",
+          "bonus": { "hp": 25, "arm": 4, "atk": 4 },
+          "desc": "【抵门】升级为【铁棘】：护甲大幅提升，受击强力反伤 12 点并附加破甲"
+        }
+      ]
+    },
+    "crossbow": {
+      "id": "crossbow",
+      "name": "弩手",
+      "role": "后排 · 单体 / 集火",
+      "preferredPos": "back",
+      "baseStats": { "hp": 60, "atk": 16, "arm": 1, "spd": 12, "crit": 0.15 },
+      "growth": { "hp": 7, "atk": 3, "arm": 0.2, "spd": 0.4 },
+      "maxCharge": 3,
+      "skill": {
+        "id": "pin_string",
+        "name": "定弦",
+        "desc": "造成150%攻击伤害并附加【标记】2回合（全队对其伤害+25%且优先集火）"
+      },
+      "passive": {
+        "name": "瞄准",
+        "desc": "攻击生命高于70%的敌人时，暴击率+15%"
+      },
+      "lv5Choices": [
+        { "id": "xbow_hunt", "name": "追猎", "desc": "击杀目标后立即获得2点充能" },
+        { "id": "xbow_sunder", "name": "破弦", "desc": "暴击时附加【破甲】2回合" }
+      ],
+      "advanced": {
+        "id": "cloudpiercer",
+        "name": "穿云弩",
+        "bonus": { "atk": 8, "crit": 0.08 },
+        "desc": "【定弦】升级为【贯弦】：无视50%护甲，暴击时对随机另一敌造成50%溅射"
+      },
+      "advChoices": [
+        {
+          "id": "cloudpiercer",
+          "name": "穿云弩",
+          "bonus": { "atk": 8, "crit": 0.08 },
+          "desc": "【定弦】升级为【贯弦】：无视50%护甲，暴击时对随机另一敌造成50%溅射"
+        },
+        {
+          "id": "rapid_ranger",
+          "name": "连珠游侠",
+          "bonus": { "atk": 6, "crit": 0.06, "hp": 15 },
+          "desc": "【定弦】升级为【连矢】：普攻 35% 额外追射一箭，击杀敌人回复 1 充能"
+        }
+      ]
+    },
+    "lantern": {
+      "id": "lantern",
+      "name": "提灯人",
+      "role": "后排 · 治疗 / 控灯",
+      "preferredPos": "back",
+      "baseStats": { "hp": 65, "atk": 10, "arm": 2, "spd": 11, "crit": 0.05 },
+      "growth": { "hp": 8, "atk": 2, "arm": 0.3, "spd": 0.3 },
+      "maxCharge": 3,
+      "skill": {
+        "id": "trim_wick",
+        "name": "拨芯",
+        "desc": "治疗生命最低友军(22+80%攻击)，并恢复6%灯火（每战限回灯火1次）"
+      },
+      "passive": {
+        "name": "守明",
+        "desc": "灯火≥50%时，每回合结束全队回复2点生命"
+      },
+      "lv5Choices": [
+        { "id": "lantern_cleanse", "name": "长芯", "desc": "拨芯同时清除目标1个负面状态" },
+        { "id": "lantern_radiance", "name": "借光", "desc": "灯火≥70%时全队攻击+10%" }
+      ],
+      "advChoices": [
+        {
+          "id": "daybreak_cleric",
+          "name": "司昼圣官",
+          "bonus": { "hp": 25, "atk": 5, "arm": 2 },
+          "desc": "【拨芯】升级为【司昼】：治疗量+30%并惠及全体，每战可回灯 2 次"
+        },
+        {
+          "id": "dusk_walker",
+          "name": "暗火行者",
+          "bonus": { "hp": 18, "atk": 7, "crit": 0.08 },
+          "desc": "【拨芯】升级为【暗火】：治疗同时给全队+14护盾，灯火<50%时全队攻+15%"
+        }
+      ]
+    },
+    "pyro": {
+      "id": "pyro",
+      "name": "引火师",
+      "role": "后排 · 灼烧 / 群体",
+      "preferredPos": "back",
+      "baseStats": { "hp": 58, "atk": 14, "arm": 1, "spd": 10, "crit": 0.1 },
+      "growth": { "hp": 7, "atk": 2.8, "arm": 0.2, "spd": 0.3 },
+      "maxCharge": 4,
+      "skill": {
+        "id": "ignite",
+        "name": "引燃",
+        "desc": "全体85%攻击伤害+2层【灼烧】；目标已有≥3层灼烧则引爆（每层6点无视护甲）"
+      },
+      "passive": {
+        "name": "余烬",
+        "desc": "普通攻击有50%概率附加1层【灼烧】"
+      },
+      "lv5Choices": [
+        { "id": "pyro_hotcoal", "name": "旺炭", "desc": "灼烧单层伤害由4提升至5" },
+        { "id": "pyro_stoke", "name": "助燃", "desc": "场上有敌人灼烧时每回合额外+1充能（每战限2次）" }
+      ],
+      "advChoices": [
+        {
+          "id": "blast_archmage",
+          "name": "爆炎魔导",
+          "bonus": { "atk": 9, "crit": 0.06 },
+          "desc": "【引燃】升级为【爆炎】：灼烧引爆单层伤害+4，引爆后保留 1 层余火"
+        },
+        {
+          "id": "ash_warlock",
+          "name": "灰烬术士",
+          "bonus": { "hp": 20, "atk": 6, "arm": 2 },
+          "desc": "【引燃】升级为【灰烬】：附带全体【破甲】2回合，灼烧每层额外回自身 2 血"
+        }
+      ]
+    }
+  },
+  "expTable": [0, 0, 60, 150, 280, 460, 700, 1010, 1410, 1910, 2530],
+  "initialResidents": [
+    {
+      "id": "res_ali",
+      "name": "阿砾",
+      "classId": "shield",
+      "specialty": "smelter",
+      "specialtyLabel": "熔铁炉 +25%",
+      "trait": "老练井工 · 生命+5",
+      "bonus": { "hp": 5 },
+      "defaultWork": null,
+      "inDefaultParty": true
+    },
+    {
+      "id": "res_weixian",
+      "name": "苇弦",
+      "classId": "crossbow",
+      "specialty": "lumber",
+      "specialtyLabel": "木料架 +25%",
+      "trait": "旧日猎户 · 暴击+3%",
+      "bonus": { "crit": 0.03 },
+      "defaultWork": null,
+      "inDefaultParty": true
+    },
+    {
+      "id": "res_xiaoman",
+      "name": "小满",
+      "classId": "lantern",
+      "specialty": "infirmary",
+      "specialtyLabel": "看护所 +25%",
+      "trait": "守灯少年 · 初始灯火+3%",
+      "bonus": { "startTorch": 3 },
+      "defaultWork": null,
+      "inDefaultParty": true
+    },
+    {
+      "id": "res_jingu",
+      "name": "烬姑",
+      "classId": "pyro",
+      "specialty": "kitchen",
+      "specialtyLabel": "灶房 +25%",
+      "trait": "炉灰老妇 · 灼烧率+10%",
+      "bonus": { "burnChance": 0.1 },
+      "defaultWork": "kitchen",
+      "inDefaultParty": false
+    },
+    {
+      "id": "res_shidun",
+      "name": "石墩",
+      "classId": "shield",
+      "specialty": "lumber",
+      "specialtyLabel": "木料架 +25%",
+      "trait": "沉默铁匠 · 护甲+1 速度-1",
+      "bonus": { "arm": 1, "spd": -1 },
+      "defaultWork": "lumber",
+      "inDefaultParty": false
+    },
+    {
+      "id": "res_qingmai",
+      "name": "青麦",
+      "classId": "lantern",
+      "specialty": "kitchen",
+      "specialtyLabel": "灶房 +25%",
+      "trait": "草药学徒 · 治疗+10%",
+      "bonus": { "healBonus": 0.1 },
+      "defaultWork": "smelter",
+      "inDefaultParty": false
+    }
+  ],
+  "recruitableResidents": [
+    {
+      "id": "res_qiliang",
+      "name": "七两",
+      "classId": "crossbow",
+      "specialty": "market",
+      "specialtyLabel": "井口集市 买卖优惠5%",
+      "trait": "行商学徒 · 战利品行银+10%",
+      "bonus": { "silverBonus": 0.1 }
+    },
+    {
+      "id": "res_jiaotan",
+      "name": "焦炭",
+      "classId": "pyro",
+      "specialty": "archive",
+      "specialtyLabel": "档案室 +25%",
+      "trait": "矿坑独行者 · 攻击+2 生命-5",
+      "bonus": { "atk": 2, "hp": -5 }
+    }
+  ]
+}

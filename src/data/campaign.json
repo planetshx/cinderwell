@@ -1,0 +1,346 @@
+{
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "name": "枯井",
+      "subtitle": "借火于渊",
+      "theme": "ch1",
+      "mechanic": "torch",
+      "mechanicName": "提灯光圈",
+      "mechanicDesc": "经典迷雾地宫，注意灯火补给与暗刺陷阱",
+      "rationCost": 12,
+      "recLevel": 1,
+      "scaleMult": 1.0,
+      "keyItem": { "id": "key_ch1", "name": "青铜井闸摇柄", "desc": "校直后可彻底敞开枯井深处脉室闸门" },
+      "midBossId": "EL05",
+      "secretBossId": "SB01",
+      "bossId": "B01",
+      "relic": { "id": "rel_ch1", "name": "干涸的官灯印", "desc": "全局行银掉落 +8%", "bonus": { "silverPct": 0.08 } },
+      "normalPool": ["E01", "E02", "E03", "E04", "E13", "E14", "E15", "E05", "E07"],
+      "elitePool": ["EL01", "EL02", "EL05"]
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "name": "沉市",
+      "subtitle": "黑水契约",
+      "theme": "ch2",
+      "mechanic": "tide",
+      "mechanicName": "黑水潮汐",
+      "mechanicDesc": "黑水积街每步耗灯略增，行银掉落 +25%，击败收债铜像迎重大裁决",
+      "rationCost": 18,
+      "recLevel": 3,
+      "scaleMult": 1.32,
+      "keyItem": { "id": "key_ch2", "name": "真司税铜砝码", "desc": "可破除收债铜像厚重金库护甲" },
+      "midBossId": "MB02",
+      "secretBossId": "SB02",
+      "bossId": "B02",
+      "relic": { "id": "rel_ch2", "name": "夜历零年税簿", "desc": "集市买入 -6% · 战斗经验 +10%", "bonus": { "expPct": 0.1 } },
+      "normalPool": ["E03", "E06", "E07", "E09", "E16", "E17", "E18"],
+      "elitePool": ["EL03", "EL08", "MB02"]
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "name": "铸渊",
+      "subtitle": "无面工坊",
+      "theme": "ch3",
+      "mechanic": "heat",
+      "mechanicName": "炉温燥热",
+      "mechanicDesc": "灯火消耗减半，但移动积攒燥热值：高热时全队攻击+20%、受击+15%，踩火盆/灯油可降温",
+      "rationCost": 24,
+      "recLevel": 5,
+      "scaleMult": 1.68,
+      "keyItem": { "id": "key_ch3", "name": "七地日总图残页", "desc": "揭晓长夜真相与主熔炉弱点" },
+      "midBossId": "MB03",
+      "secretBossId": "SB03",
+      "bossId": "B03",
+      "relic": { "id": "rel_ch3", "name": "大匠未完遗嘱", "desc": "全体冒险家永久攻击 +4", "bonus": { "atkFlat": 4 } },
+      "normalPool": ["E04", "E08", "E12", "E19", "E20"],
+      "elitePool": ["EL04", "EL07", "MB03"]
+    },
+    {
+      "id": "ch4",
+      "num": 4,
+      "name": "菌海",
+      "subtitle": "共梦根系",
+      "theme": "ch4",
+      "mechanic": "spore",
+      "mechanicName": "孢子幻觉",
+      "mechanicDesc": "低灯火时幻觉升高，敌方暴烈但掉落翻倍；收集记忆孢子可共鸣共梦母株",
+      "rationCost": 30,
+      "recLevel": 7,
+      "scaleMult": 2.05,
+      "keyItem": { "id": "key_ch4", "name": "微光记忆孢子", "desc": "小石头托付的菌海信物，可平息母株狂暴" },
+      "midBossId": "MB04",
+      "secretBossId": "SB04",
+      "bossId": "B04",
+      "relic": { "id": "rel_ch4", "name": "共梦微光镜匣", "desc": "全体冒险家永久生命 +20", "bonus": { "hpFlat": 20 } },
+      "normalPool": ["E10", "E11", "E14", "E15", "E19"],
+      "elitePool": ["EL06", "MB04"]
+    },
+    {
+      "id": "ch5",
+      "num": 5,
+      "name": "无昼庭",
+      "subtitle": "旧王档案",
+      "theme": "ch5",
+      "mechanic": "sundial",
+      "mechanicName": "青铜日晷",
+      "mechanicDesc": "探索时可随时拨动日晷：炽光态(我方攻+15%视野广) ↔ 暗影态(暴击+15%掉银+25%)",
+      "rationCost": 36,
+      "recLevel": 8,
+      "scaleMult": 2.45,
+      "keyItem": { "id": "key_ch5", "name": "旧王玉玺残片", "desc": "开启通往地心初代地日的最后天梯" },
+      "midBossId": "MB05",
+      "secretBossId": "SB05",
+      "bossId": "B05",
+      "relic": { "id": "rel_ch5", "name": "守火人记忆碎片", "desc": "全队开战初始充能 +1（最高不超上限）", "bonus": { "startCharge": 1 } },
+      "normalPool": ["E06", "E12", "E18", "E19", "E20"],
+      "elitePool": ["EL04", "EL07", "EL08", "MB05"]
+    },
+    {
+      "id": "ch6",
+      "num": 6,
+      "name": "地日之心",
+      "subtitle": "长夜之终",
+      "theme": "ch6",
+      "mechanic": "core",
+      "mechanicName": "地心回响",
+      "mechanicDesc": "前五章缔约盟友将在井下前来支援；击败【初代地日】迎接四大最终结局！",
+      "rationCost": 42,
+      "recLevel": 9,
+      "scaleMult": 2.9,
+      "keyItem": { "id": "key_ch6", "name": "天火总闸密钥", "desc": "决定七十二年长夜命运的最终钥匙" },
+      "midBossId": "MB05",
+      "secretBossId": "SB05",
+      "bossId": "B06",
+      "relic": { "id": "rel_ch6", "name": "初代地日余烬", "desc": "全体冒险家永久全属性 +10%", "bonus": { "allPct": 0.1 } },
+      "normalPool": ["E11", "E12", "E19", "E20"],
+      "elitePool": ["EL06", "EL07", "EL08"]
+    }
+  ],
+  "stories": {
+    "ch1_enter": {
+      "id": "ch1_enter",
+      "chapter": 1,
+      "speakerId": "res_ali",
+      "title": "第一章 · 夜历元年的石碑",
+      "lines": [
+        "提灯光圈推开井底黑雾，墙角露出一块被黑水蚀去半截的旧工部石碑。",
+        "“凡入枯井者，须佩官灯。灯灭三刻不返，视作已亡，井口封闸。”落款停在夜历元年。",
+        "阿砾在井口交代过：若在旧道里看见刻着三道横线的工牌，千万替他带回来。"
+      ]
+    },
+    "ch1_clear": {
+      "id": "ch1_clear",
+      "chapter": 1,
+      "speakerId": "res_qiliang",
+      "title": "枯井火脉重燃 · 泡水的沉市欠条",
+      "lines": [
+        "枯井第一条赤红火脉轰然上涌，栖火城中央的长明炉骤然化为炽亮的【地脉熔火】！",
+        "被困夹层的行商学徒七两随冒险家爬出井口，颤抖着递出一张泡胀的黄麻欠条：",
+        "“枯井黑水退下半尺，通往第二章「沉市」的旧集市闸门露出来了！我师父老秤还被一尊发疯的青铜税像扣在下面抵债呢！”"
+      ]
+    },
+    "ch2_enter": {
+      "id": "ch2_enter",
+      "chapter": 2,
+      "speakerId": "res_qiliang",
+      "title": "第二章 · 退潮后的黑水长街",
+      "lines": [
+        "顺着新露出的石阶踏入沉市，歪斜的“盐行”“当铺”木牌半浸在冰冷黑水中。",
+        "二楼木廊阴影里突然砸下一块碎砖，裹着湿蓑衣的地下遗民嘶哑喊道：“滚回上面去！你们烧起枯井火脉，把咱们养了十年的冷菌田干死了一半！”",
+        "在这里，点亮火焰的人并不是救世主。"
+      ]
+    },
+    "ch2_decision": {
+      "id": "ch2_decision",
+      "chapter": 2,
+      "speakerId": "res_qiliang",
+      "title": "重大裁决 · 沉市税库之火",
+      "lines": [
+        "收债的铜像轰然断折，金库后方露出通向地表与沉市冷巷的双路火脉阀门。",
+        "获救的灰篷大掌柜老秤叹了口气：“全抽回栖火城，地面能暖一整年；留一半在下面，这些躲在黑水里的老百姓就不至于冻死。”",
+        "掌炉人，这道阀门归你决定。"
+      ],
+      "choices": [
+        {
+          "id": "ch2_surface",
+          "label": "全数抽归栖火城（地表倾向）",
+          "hint": "立刻获得 炉晶+5 · 库银+240 · 营地产出永久+15%（沉市声望下降）",
+          "scaleDelta": 2,
+          "faction": { "surface": 2, "sunken": -2 },
+          "reward": { "crystal": 5, "silver": 240 }
+        },
+        {
+          "id": "ch2_share",
+          "label": "分流半脉留予沉市（地下盟约）",
+          "hint": "获得 炉晶+2 · 库银+90 · 沉市声望大增 · 解锁隐藏冒险家【沉市渡客】与终战支援！",
+          "scaleDelta": -2,
+          "faction": { "sunken": 3 },
+          "unlockAdventurer": "sunken_ferryman",
+          "reward": { "crystal": 2, "silver": 90 }
+        },
+        {
+          "id": "ch2_trade",
+          "label": "签立「以盐换火」平衡商约",
+          "hint": "获得 炉晶+3 · 库银+150 · 口粮+120 · 两界关系稳步向好",
+          "scaleDelta": 0,
+          "faction": { "surface": 1, "sunken": 2 },
+          "reward": { "crystal": 3, "silver": 150, "ration": 120 }
+        }
+      ]
+    },
+    "ch3_enter": {
+      "id": "ch3_enter",
+      "chapter": 3,
+      "speakerId": "res_shidun",
+      "title": "第三章 · 空转七十年的锻锤",
+      "lines": [
+        "厚重泄压铁门后涌出灼人铁雾。几十柄水力锻锤仍在无人看管的轨道上日夜起落，砸着冷透的废铁。",
+        "大匠图纸室里，冒险家拼齐了半张焦黄的【七地日总图】，角落留着旧王朱批：",
+        "“七地日齐燃，必抽干天火脉致地表永夜。御前批复：准。地上无矿，弃之。”——长夜从来不是天灾。"
+      ]
+    },
+    "ch3_decision": {
+      "id": "ch3_decision",
+      "chapter": 3,
+      "speakerId": "res_shidun",
+      "title": "重大裁决 · 无面炉主的余温",
+      "lines": [
+        "无面炉主的巨钳冷却成暗铁雕像。主熔炉深处仍有几具未失控的理智铁偶静静停在锻台前等待指令。",
+        "石墩擦着满手铁灰问你：“拆掉主炉，咱们立刻能拿到最顶级的赤金与炉晶；若留住低功率炉火，这群铁偶就能替栖火城代工锻铁。”"
+      ],
+      "choices": [
+        {
+          "id": "ch3_dismantle",
+          "label": "彻底拆解主熔炉（地表倾向）",
+          "hint": "立刻获得 炉晶+6 · 铁料+300 · 库银+200",
+          "scaleDelta": 2,
+          "faction": { "surface": 2, "forge": -2 },
+          "reward": { "crystal": 6, "iron": 300, "silver": 200 }
+        },
+        {
+          "id": "ch3_preserve",
+          "label": "接管并保留低功率工坊（铸渊盟约）",
+          "hint": "获得 炉晶+2 · 铸渊声望大增 · 解锁隐藏冒险家【铁偶操偶师】与终战支援！",
+          "scaleDelta": -2,
+          "faction": { "forge": 3 },
+          "unlockAdventurer": "golem_artificer",
+          "reward": { "crystal": 2, "iron": 120 }
+        }
+      ]
+    },
+    "ch4_enter": {
+      "id": "ch4_enter",
+      "chapter": 4,
+      "speakerId": "res_qingmai",
+      "title": "第四章 · 菌海深处的微光村",
+      "lines": [
+        "穿过铸渊底部的裂隙，漫天幽蓝发光巨菌映亮了整座地底溶洞。这里竟然坐落着靠微光菌活命的「微光村」。",
+        "在村口，冒险家终于见到了阿砾失散多年的弟弟「小石头」——他左肩已生出淡蓝菌伞，却神智清明。",
+        "“告诉阿砾哥，我在这儿能看见光。地面太亮了，我回不去了，但只要这井还通着，我们便还是一家人。”"
+      ]
+    },
+    "ch4_decision": {
+      "id": "ch4_decision",
+      "chapter": 4,
+      "speakerId": "res_ali",
+      "title": "重大裁决 · 共梦孢子之约",
+      "lines": [
+        "共梦母株的失控分体已被平息，庞大的荧光根系缓缓垂下，里面流动着微光村两代人的记忆与微温。",
+        "阿砾握紧了弟弟托人带回的菌灯，抬头望向你：“掌炉的，斩断母根能抽出最澎湃的火脉冲开云层；留住它，小石头和村子就能活下去。”"
+      ],
+      "choices": [
+        {
+          "id": "ch4_sever",
+          "label": "斩断菌根独吞地热（地表倾向）",
+          "hint": "获得 炉晶+7 · 库银+320（微光村彻底枯萎）",
+          "scaleDelta": 2,
+          "faction": { "surface": 2, "mycelium": -3 },
+          "reward": { "crystal": 7, "silver": 320 }
+        },
+        {
+          "id": "ch4_pact",
+          "label": "与微光村缔结共梦盟约（菌海盟约）",
+          "hint": "获得 炉晶+3 · 解锁隐藏冒险家【菌海孢语者】与终战冷光屏障支援！",
+          "scaleDelta": -2,
+          "faction": { "mycelium": 3 },
+          "unlockAdventurer": "spore_channeler",
+          "reward": { "crystal": 3, "ration": 180 }
+        }
+      ]
+    },
+    "ch5_enter": {
+      "id": "ch5_enter",
+      "chapter": 5,
+      "speakerId": "res_weixian",
+      "title": "第五章 · 永夜御座与日晷",
+      "lines": [
+        "菌海尽头矗立着宏伟冰冷的黑曜石王庭——无昼庭。倒悬的巨大青铜日晷依然在走廊里缓慢旋转。",
+        "旧史残卷揭示了最后的真相：七座地日陆续裂心反噬时，旧王贵族封死全部井口逃入地心，把百姓抛弃在枯井与沉市。",
+        "拨动迷宫中的青铜日晷，即可在炽光态与暗影态间自由切换破局。"
+      ]
+    },
+    "ch6_enter": {
+      "id": "ch6_enter",
+      "chapter": 6,
+      "speakerId": "res_xiaoman",
+      "title": "最终章 · 地日之心",
+      "lines": [
+        "手握【天火总闸密钥】，冒险家乘天梯降入地心巨窟。六座熄灭地日的庞大青铜残骸如群山环立，中央悬浮着仍在剧烈搏动的【初代地日】。",
+        "小满提着灯站在井口高喊：“掌炉的！天上的云层裂口越来越大了——大家都在上面等你们回家！”"
+      ]
+    }
+  },
+  "endings": {
+    "sun_return": {
+      "id": "sun_return",
+      "title": "结局 A · 烈日归天",
+      "subtitle": "白昼重临人间，深渊坠入永冬",
+      "lines": [
+        "你亲手拉下总闸，拆毁了七座地日。积压七十二年的天火脉如金色海啸冲破云层，刺眼而炽热的太阳终于再次照亮栖火城。",
+        "枯土发芽，小满仰望天空泪流满面。而在深井之下，失去余温的沉市与菌海悄然封冻。",
+        "栖火城活了下来，并将在明亮的阳光里永远铭记这份沉重的账单。"
+      ]
+    },
+    "shared_twilight": {
+      "id": "shared_twilight",
+      "title": "真结局 B · 微光共昼",
+      "subtitle": "当光只够照亮一部分人时，我们选择平分黎明",
+      "lines": [
+        "凭借沉市、铸渊与菌海的共同盟约，你没有彻底引爆初代地日，而是将其重铸为「双脉微光枢」。",
+        "地表迎来柔和的淡金晨昏，云雾散尽却不再灼烈；地底保留了温润的微光菌海与热市。",
+        "老秤、阿砾、小石头与栖火城众人在新修的井口集市签下了《新历元年第一页账簿》——地面与深渊，第一次不再彼此吞噬。"
+      ]
+    },
+    "new_furnace_king": {
+      "id": "new_furnace_king",
+      "title": "结局 C · 新炉之王",
+      "subtitle": "不信旧王，亦不祈苍天，以凡人之炉统御深渊",
+      "lines": [
+        "你夺取了初代地日的完整核心，将六层地脉尽数并入长明炉。栖火城向外扩张成横跨地表与地心的庞大钢铁炉都。",
+        "冒险家公会成为新秩序的执法者，炉火比旧王国鼎盛时期更加炽烈——只是每当夜深，人们仍会想起那个问过“炉子还能烧多久”的寒夜。"
+      ]
+    },
+    "lantern_keepers": {
+      "id": "lantern_keepers",
+      "title": "隐藏结局 D · 长夜守灯",
+      "subtitle": "拒绝以记忆为柴，带着凡间底火走向未知",
+      "lines": [
+        "在空王座前看透地日以历代守火人记忆为燃料的真相后，你亲手熄灭了失控的初代地日。",
+        "你只取走一簇最纯粹、不再吞噬任何人的温和底火，与所有愿意同行的居民、冒险家和地下遗民一起点燃成千上万盏小小提灯，并肩走进不再被太阳或旧王奴役的新纪元。"
+      ]
+    }
+  },
+  "bountyPool": [
+    { "id": "b_kill3", "title": "清理井道", "desc": "累计赢得 2 场井下战斗", "metric": "battlesWon", "target": 2, "reward": { "silver": 55, "iron": 25, "crystal": 0 } },
+    { "id": "b_elite1", "title": "精英悬赏", "desc": "击败 1 名任意层精英怪", "metric": "elitesWon", "target": 1, "reward": { "silver": 85, "iron": 35, "crystal": 1 } },
+    { "id": "b_chest2", "title": "铁箱摸金", "desc": "在迷宫中撬开 2 个上锁铁箱", "metric": "chestsOpened", "target": 2, "reward": { "silver": 65, "wood": 35, "crystal": 0 } },
+    { "id": "b_dark1", "title": "暗行试胆", "desc": "在灯火低于 45% 时赢得 1 场战斗", "metric": "darkWins", "target": 1, "reward": { "silver": 95, "iron": 30, "crystal": 1 } },
+    { "id": "b_secret1", "title": "秘境猎手", "desc": "挑战并击败 1 名秘境隐藏首领", "metric": "secretsWon", "target": 1, "reward": { "silver": 160, "iron": 60, "crystal": 2 } },
+    { "id": "b_explore10", "title": "踏破迷雾", "desc": "在地牢中累计推开 12 步探索", "metric": "stepsTaken", "target": 12, "reward": { "silver": 50, "ration": 40, "crystal": 0 } }
+  ]
+}
